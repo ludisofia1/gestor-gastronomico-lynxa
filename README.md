@@ -1,8 +1,14 @@
 # Gestor Gastronómico LYNXA (versión 2.0)
 
-Sistema de gestión para bares y restaurantes que se instala en la computadora del local y funciona por red local, sin depender de internet. Es la evolución de mi proyecto final de la Tecnicatura Universitaria en Programación (UTN FRCU, 2026), cuya versión web está en [gestor-gastronomico-web](https://github.com/ludisofia1/gestor-gastronomico-web).
+Sistema de gestión para bares y restaurantes que se instala en la computadora del local y funciona por red local, sin depender de internet. Es la evolución de mi proyecto final de la Tecnicatura Universitaria en Programación (UTN FRCU, 2026).
 
-Desarrollado por Sofia Ludi. Es un producto comercial de LYNXA Sistemas, por eso este repositorio muestra el sistema pero no incluye el código fuente.
+Desarrollado por Sofia Ludi. Es un producto comercial de LYNXA Sistemas, por eso el código del servidor no está publicado.
+
+## Probalo
+
+**[Abrir la demo](https://ludisofia1.github.io/gestor-gastronomico-lynxa/demo/)**
+
+Es la interfaz real del sistema con datos de prueba. Como en GitHub Pages no corre el servidor Java, la carpeta `demo/` incluye un archivo (`demo-backend.js`) que atiende las mismas rutas de la API dentro del navegador, con las mismas reglas de negocio. Se entra con un botón por rol (administrador, cajero, cocina o mozo). Abriendo dos pestañas con roles distintos, por ejemplo Mozo y Cocina, se ve cómo los pedidos pasan de un puesto al otro.
 
 ## Capturas
 
@@ -35,4 +41,4 @@ Desarrollado por Sofia Ludi. Es un producto comercial de LYNXA Sistemas, por eso
 - Frontend: HTML, CSS y JavaScript.
 - Tests de servicios con JUnit (pedidos, ventas, reservas, usuarios, promociones y cálculo de dinero).
 
-> Los pedidos, el logo y las fotos de los platos de las capturas son datos de ejemplo (fotos de [Unsplash](https://unsplash.com)).
+> Los pedidos, el logo y las fotos de los platos de las capturas y de la demo son datos de ejemplo (fotos de [Unsplash](https://unsplash.com)).
