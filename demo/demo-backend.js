@@ -942,6 +942,9 @@
     u.activo = false; return null;
   });
 
+  // La demo no pide licencia: sin cartel de prueba.
+  ruta('GET', '/licencia/estado', () => ({ estado: 'ACTIVA', puedeTrabajar: true, mensaje: 'Demo: no necesita licencia.', aviso: null,
+    avisoGrave: false, codigoCompu: 'DEMO-DEMO-DEMO-DEMO', claveCargada: true, version: '2.1.0' }));
   ruta('GET', '/config/ingreso', () => { const c = cfg(); return { nombre: c.nombre || '', logoUrl: c.logoUrl || '', fondoLoginUrl: c.fondoLoginUrl || '',
     temaAccent: c.temaAccent || '', temaMode: c.temaMode || '', temaFondo: c.temaFondo || '', temaTarjeta: c.temaTarjeta || '', temaTexto: c.temaTexto || '' }; });
   ruta('GET', '/config', () => ({ ...cfg() }));

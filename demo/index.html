@@ -955,7 +955,7 @@ select.fi{background:var(--v2-fill)}
 .cmd-btn.cmd-cobrar.listo{background:var(--OK)!important;color:var(--OK-c)!important}
 
 /* Pestañas del tablero en el celular: control segmentado */
-.kb-mobile-tabs{background:var(--v2-fill);border-radius:7px!important;padding:2px;gap:2px;margin-bottom:16px!important}
+.kb-mobile-tabs{background:var(--v2-fill);border-radius:var(--R)!important;padding:2px;gap:2px;margin-bottom:16px!important}
 .kb-tab{border-radius:6px;font-family:'Inter',system-ui,sans-serif;font-size:12.5px;font-weight:500;letter-spacing:0;background:none;color:var(--v2-t2);padding:7px 2px;display:flex;flex-direction:column;align-items:center;gap:1px}
 .kb-tab.act{background:var(--SF);color:var(--T);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.12)}
 .kb-tab-cnt{font-size:16px;font-weight:700;color:var(--T);font-family:'Inter',system-ui,sans-serif}
@@ -998,7 +998,7 @@ select.fi{background:var(--v2-fill)}
 .btn-agregar{min-height:34px;padding:0 15px;border-radius:8px;background:rgba(var(--AC-rgb),.12);color:var(--Y);font-size:14px;font-weight:600}
 .mg-cat{border:none;border-radius:8px;padding:7px 14px;font-size:14px;font-weight:500;background:var(--v2-fill);color:var(--v2-t2)}
 .mg-cat.on{background:var(--T);color:var(--SF);border:none}
-#np-asap{border:none!important;border-radius:var(--v2-rs)!important;background:var(--v2-fill)!important;font-size:14.5px!important;padding:11px!important}
+#np-asap{border:none!important;border-radius:var(--R)!important;background:var(--v2-fill)!important;font-size:14.5px!important;padding:11px!important}
 .np-registrar{min-height:52px;font-size:16px}
 @media(min-width:1000px){
   .np-main{grid-template-columns:minmax(0,1fr) minmax(360px,420px)!important;grid-template-areas:"carta datos" "carta comanda";gap:22px!important}
@@ -1070,17 +1070,17 @@ select.fi{background:var(--v2-fill)}
 /* =====================================================================
    BLOQUES COMUNES (Configuración, Ventas, Reservas, Usuarios, Menú)
    ===================================================================== */
-.cfg-bloque{background:var(--SF)!important;border:none!important;border-radius:var(--v2-r)!important;padding:20px!important}
+.cfg-bloque{background:var(--SF)!important;border:none!important;border-radius:var(--R)!important;padding:20px!important}
 .cfg-bloque>div:first-child[style*="font-weight:700"]{color:var(--T)!important;font-size:17px!important;margin-bottom:16px!important}
 #sp-config .fi{max-width:none}
 #sp-config [style*="border-top:1px solid"]{border-top-color:var(--v2-hair)!important}
-#modo-pill{border:none!important;background:var(--v2-fill);border-radius:7px!important;padding:2px!important}
-#modo-pill button{border-radius:6px!important;font-size:13.5px!important;font-weight:500!important}
-#btn-guardar-config{border-radius:8px!important;min-height:52px;font-size:16px!important;font-weight:600!important}
+#modo-pill{border:none!important;background:var(--v2-fill);border-radius:var(--R)!important;padding:2px!important}
+#modo-pill button{border-radius:var(--R)!important;font-size:13.5px!important;font-weight:500!important}
+#btn-guardar-config{border-radius:var(--R)!important;min-height:52px;font-size:16px!important;font-weight:600!important}
 #sp-config input[type=checkbox],#sp-config input[type=checkbox]+label{accent-color:var(--OK)}
 
 /* Ventas */
-.vsub{border:none!important;border-radius:7px!important;background:none!important;color:var(--v2-t2)!important;font-weight:500!important;padding:8px!important}
+.vsub{border:none!important;border-radius:var(--R)!important;background:none!important;color:var(--v2-t2)!important;font-weight:500!important;padding:8px!important}
 .vsub.on{background:var(--SF)!important;color:var(--T)!important;font-weight:600!important;box-shadow:0 1px 3px rgba(0,0,0,.1)}
 #sp-ventas>div[style*="display:flex;gap:8px"]{background:var(--v2-fill);border-radius:8px;padding:3px;gap:3px!important;max-width:460px}
 .cj{background:var(--SF);border:none;border-radius:var(--v2-r);padding:22px}
@@ -1105,23 +1105,23 @@ select.fi{background:var(--v2-fill)}
 .cj-fila .cj-t{font-weight:600;font-variant-numeric:tabular-nums}
 .cj-sec{font-size:20px;font-weight:700;letter-spacing:-.02em}
 .cj-ant{background:var(--SF);border:none;border-radius:10px}
-.cj-buscar input,.cj-buscar button{border:none!important;background:var(--v2-fill)!important;border-radius:8px!important;padding:7px 13px!important;font-size:13.5px!important}
-#vpane-informe>div{background:var(--SF)!important;border:none!important;border-radius:var(--v2-r)!important;padding:22px!important}
-#vpane-informe [data-inf-rapido],#vpane-informe input[type=date]{border:none!important;background:var(--v2-fill)!important;border-radius:8px!important;padding:7px 13px!important;font-size:13px!important;color:var(--T)!important}
+.cj-buscar input,.cj-buscar button{border:none!important;background:var(--v2-fill)!important;border-radius:var(--R)!important;padding:7px 13px!important;font-size:13.5px!important}
+#vpane-informe>div{background:var(--SF)!important;border:none!important;border-radius:var(--R)!important;padding:22px!important}
+#vpane-informe [data-inf-rapido],#vpane-informe input[type=date]{border:none!important;background:var(--v2-fill)!important;border-radius:var(--R)!important;padding:7px 13px!important;font-size:13px!important;color:var(--T)!important}
 
 /* Reservas */
 #sp-reservas .ttl b{color:inherit}
-#sp-reservas [style*="border:1px solid rgba(var(--FG-rgb),.1)"]{border:none!important;background:var(--v2-fill)!important;border-radius:8px!important}
+#sp-reservas [style*="border:1px solid rgba(var(--FG-rgb),.1)"]{border:none!important;background:var(--v2-fill)!important;border-radius:var(--R)!important}
 .ri{padding:13px 16px;border-bottom:.5px solid var(--v2-hair)}
 .ri-dia{background:none;color:var(--v2-t2);font-size:13px;font-weight:500;padding:14px 16px 6px}
 .ri-tag{border-radius:8px;font-size:11.5px;font-weight:600;padding:2px 8px}
-.res-form,#sp-reservas .res-form{background:var(--SF)!important;border:none!important;border-radius:var(--v2-r)!important;padding:20px!important}
-#res-btn-guardar{border-radius:8px!important;min-height:48px;font-weight:600!important}
-#sp-reservas .resg>div:first-child{background:var(--SF)!important;border:none!important;border-radius:var(--v2-r)!important;overflow:hidden}
+.res-form,#sp-reservas .res-form{background:var(--SF)!important;border:none!important;border-radius:var(--R)!important;padding:20px!important}
+#res-btn-guardar{border-radius:var(--R)!important;min-height:48px;font-weight:600!important}
+#sp-reservas .resg>div:first-child{background:var(--SF)!important;border:none!important;border-radius:var(--R)!important;overflow:hidden}
 
 /* Gestor de menú */
 .mg-item{background:var(--SF);border:none;border-radius:var(--v2-r)}
-.mg-bcat{border-radius:8px!important;border:none!important;background:var(--v2-fill)!important;color:var(--T)!important;font-weight:600!important;font-size:13.5px!important;padding:8px 14px!important}
+.mg-bcat{border-radius:var(--R)!important;border:none!important;background:var(--v2-fill)!important;color:var(--T)!important;font-weight:600!important;font-size:13.5px!important;padding:8px 14px!important}
 .mg-bcat.mg-bcat-del{color:var(--RD)!important}
 .mg-bcat.mg-bcat-ok{background:var(--AC)!important;color:var(--AC-c)!important}
 
@@ -1143,7 +1143,7 @@ select.fi{background:var(--v2-fill)}
 .rimeta{font-size:13px!important;color:var(--v2-t2)!important}
 .riinfo>div[style*="font-size:11px"]{font-size:13px!important}
 .rihora{font-size:19px!important;font-weight:700!important;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.ri button,.riright button{border:none!important;border-radius:8px!important;background:var(--v2-fill)!important;padding:6px 12px!important;font-size:12.5px!important;font-weight:600!important}
+.ri button,.riright button{border:none!important;border-radius:var(--R)!important;background:var(--v2-fill)!important;padding:6px 12px!important;font-size:12.5px!important;font-weight:600!important}
 
 /* Gestor de menú: tarjetas con foto */
 .mg-img{height:170px;background:rgba(var(--AC-rgb),.06)}
@@ -1154,7 +1154,7 @@ select.fi{background:var(--v2-fill)}
 .mg-edit,.mg-del{border:none;border-radius:8px;padding:8px 6px;font-size:13px;font-weight:600}
 .mg-edit{background:var(--v2-fill);color:var(--T)}
 .mg-del{background:none;color:var(--RD)}
-.mg-add-card{background:var(--v2-fill)!important;border:1.5px dashed var(--v2-hair)!important;border-radius:var(--v2-r)!important}
+.mg-add-card{background:var(--v2-fill)!important;border:1.5px dashed var(--v2-hair)!important;border-radius:var(--R)!important}
 .mg-cat.mg-cat-fuera{border:1.5px dashed var(--v2-hair)}
 .mg-img-btn{border-radius:8px;border:none;background:rgba(255,255,255,.9);color:#111;font-weight:600;padding:7px 12px}
 
@@ -1195,7 +1195,7 @@ select.fi{background:var(--v2-fill)}
 
 /* Reservas: un solo encuadre */
 .res-filtros{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:-4px 0 16px}
-.rlist{background:var(--SF)!important;border:none!important;border-radius:var(--v2-r)!important}
+.rlist{background:var(--SF)!important;border:none!important;border-radius:var(--R)!important}
 .rlh{background:none!important;border-bottom:.5px solid var(--v2-hair)!important;padding:16px 16px 12px!important}
 .rlht{font-size:17px!important;font-weight:700!important}
 .rlh-cnt{font-size:13px;color:var(--v2-t2)}
@@ -1271,7 +1271,7 @@ select.fi{background:var(--v2-fill)}
 #ep-items{gap:0!important}
 .ep-item{border:none!important;border-radius:0!important;background:none!important;padding:9px 0!important;position:relative}
 .ep-item+.ep-item::before{content:"";position:absolute;left:46px;right:0;top:0;border-top:.5px solid var(--v2-hair)}
-.ep-item.ep-nueva{background:rgba(var(--AC-rgb),.06)!important;border-radius:7px!important;padding:9px 8px!important}
+.ep-item.ep-nueva{background:rgba(var(--AC-rgb),.06)!important;border-radius:var(--R)!important;padding:9px 8px!important}
 .ep-item .ep-foto{width:36px!important;height:36px!important;border-radius:6px}
 .ep-item .ep-foto svg{width:18px;height:18px}
 .ep-nom{font-size:14.5px;font-weight:500}
@@ -1282,15 +1282,15 @@ select.fi{background:var(--v2-fill)}
 .ep-prod+.ep-prod::before{content:"";position:absolute;left:46px;right:0;top:0;border-top:.5px solid var(--v2-hair)}
 .ep-prod .ep-foto{width:36px!important;height:36px!important;border-radius:6px}
 /* Ver cuenta: botones en una línea */
-.modal-actions .mbsave,.modal-actions .mbcancel{border-radius:8px!important;min-height:42px;white-space:nowrap}
+.modal-actions .mbsave,.modal-actions .mbcancel{border-radius:var(--R)!important;min-height:42px;white-space:nowrap}
 .modal-actions .mbcancel{border:none!important;background:var(--v2-fill)!important;color:var(--T)!important}
 .mb-suave{background:rgba(var(--AC-rgb),.12)!important;color:var(--Y)!important;border:none!important}
-.cj-anular-mov{border:none!important;border-radius:8px!important;background:rgba(226,75,74,.1)!important;color:var(--RD)!important;font-size:12px!important;padding:3px 10px!important}
+.cj-anular-mov{border:none!important;border-radius:var(--R)!important;background:rgba(226,75,74,.1)!important;color:var(--RD)!important;font-size:12px!important;padding:3px 10px!important}
 /* Platos de retiro/delivery: si el nombre es largo, sigue alineado al texto y no debajo del número */
 .v2-c-items>div{display:grid;grid-template-columns:1.4em minmax(0,1fr);column-gap:6px}
 .v2-c-items .q{margin-right:0!important;text-align:right}
-.ep-pie .mbcancel{border:none!important;background:var(--v2-fill)!important;color:var(--T)!important;border-radius:8px!important}
-.ep-pie .mbsave{border-radius:8px!important}
+.ep-pie .mbcancel{border:none!important;background:var(--v2-fill)!important;color:var(--T)!important;border-radius:var(--R)!important}
+.ep-pie .mbsave{border-radius:var(--R)!important}
 
 /* ===== J7: Pedidos activos en Mesas, Delivery y Retiro ===== */
 #ped-kanban{grid-template-columns:repeat(4,minmax(0,1fr))!important}
@@ -1354,7 +1354,7 @@ select.fi{background:var(--v2-fill)}
 
 /* ===== J12: buscador al lado de "Carta" ===== */
 .np-carta-head{justify-content:flex-start!important;gap:16px!important}
-.np-buscar{max-width:320px!important;flex:1;border:none!important;background:var(--v2-fill)!important;border-radius:8px!important;padding:9px 14px!important;font-size:14px!important;box-shadow:none!important}
+.np-buscar{max-width:320px!important;flex:1;border:none!important;background:var(--v2-fill)!important;border-radius:var(--R)!important;padding:9px 14px!important;font-size:14px!important;box-shadow:none!important}
 .np-buscar:focus{outline:2px solid rgba(var(--AC-rgb),.35)!important}
 @media(max-width:560px){.np-carta-head{flex-direction:column;align-items:stretch!important;gap:10px!important}.np-buscar{max-width:none!important}}
 .inf-t{background:var(--v2-fill);border-radius:var(--v2-rs);padding:14px 16px;display:flex;flex-direction:column;gap:3px}
@@ -1536,7 +1536,8 @@ select.fi{background:var(--v2-fill)}
 :root{--LIN:#232323;--LINF:#f5f5f5;--TEN:#8a8a8a;--BG:#0a0a0a;--SF:#0a0a0a;--SUP:#121212}
 [data-theme="light"]{--LIN:#e4e4e4;--LINF:#0a0a0a;--TEN:#6b6b6b;--BG:#fafafa;--SF:#ffffff;--SUP:#fafafa}
 body,button,input,select,textarea{font-family:'Space Grotesk','Segoe UI',system-ui,sans-serif!important;letter-spacing:-.01em}
-*,*::before,*::after{border-radius:2px!important}
+*,*::before,*::after{border-radius:var(--R)!important}
+:root{--R:6px;--R-chico:4px}
 .v2-dot,.promo-sw,.promo-sw:after{border-radius:50%!important}
 /* tarjetas: sin relleno, borde de 1px */
 .v2-card,#kb-e,.cmd,.np-area-datos,.np-comanda,.np-area-comanda,.np-card,.k-card,.cfg-bloque,.cj,.cj-ant,#vpane-informe>div,.mg-item,.uc,.rlist,.promo-fila,.modal,.inf-t,.ent-lista{background:var(--SF)!important;border:1px solid var(--LIN)!important;box-shadow:none!important}
@@ -1622,6 +1623,128 @@ body,button,input,select,textarea{font-family:'Space Grotesk','Segoe UI',system-
 .v2-col-n{color:var(--MARCA)!important}
 .fi:focus,.np-buscar:focus{box-shadow:0 0 0 1px var(--MARCA)!important;outline:none!important}
 .vsub.on{box-shadow:inset 0 -2px 0 var(--MARCA)!important}
+
+/* ===== Revisión del 8/12 (M): lo que quedaba fuera del estilo mostrador ===== */
+/* M1: aviso de caja abierta hace más de un día */
+.aviso-caja{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px;padding:12px 16px;background:var(--SF);border:1px solid var(--RD);border-left:4px solid var(--RD);color:var(--T);font-size:14px}
+.aviso-caja span{flex:1 1 320px}
+.aviso-caja-btn{background:var(--RD)!important;border:1px solid var(--RD)!important;color:#fff!important;padding:8px 14px;font-weight:600;cursor:pointer;white-space:nowrap}
+/* M16: Cerrar caja más chico y separado de Retiro o gasto */
+.cj-btns{gap:8px}
+.cj-btns .cj-b1{flex:1 1 200px}
+.cj-btns .cj-b2{flex:0 0 auto;margin-left:28px;padding:0 18px;min-height:40px}
+@media (max-width:700px){.cj-btns .cj-b2{margin-left:0;flex:1 1 100%;margin-top:14px}}
+/* M3 y M12: horarios de a media hora con "Ver más horarios" */
+.np-slot-mas{display:block;width:100%;margin:2px 0 8px;padding:9px;background:var(--SOL)!important;border:1px solid var(--SOL)!important;color:var(--T);font-size:13px;font-weight:500;cursor:pointer}
+.res-hora-slots .np-slot-grilla{grid-template-columns:repeat(4,1fr)}
+.res-hora-vacia{font-size:13px;color:var(--TEN);padding:6px 0}
+#res-hora[hidden]{display:none!important}
+.res-filtro.on{background:var(--B)!important;border-color:var(--B)!important;color:var(--AC-c)!important}
+.res-form,#sp-reservas .res-form{border:1px solid var(--LIN)!important}
+#res-btn-guardar,#res-btn-cancelar-edicion{width:100%;min-height:44px;margin-top:6px;cursor:pointer}
+/* M4: sin transparentes; borrar y eliminar en rojo sólido */
+.mg-del,.mg-bcat.mg-bcat-del{background:var(--RD)!important;border:1px solid var(--RD)!important;color:#fff!important}
+.uc-off{background:var(--SOL)!important;border:1px solid var(--SOL)!important;color:var(--RD)!important}
+.ep-link{background:var(--SOL)!important;border:1px solid var(--SOL)!important;color:var(--T)!important}
+.mg-add-card{border:1px solid var(--LIN)!important}
+.mg-add-card div{color:var(--T)!important}
+/* M6: todos los montos con la letra de números */
+.v2-n,.v2-c-amt,.v2-row-r,.dto-linea span,.cj-det b,.cj-dto,.cj-sin-dto,.inf-row>span:last-child,.inf-pago b,.inf-t span b,.mg-price,.ep-precio,.pm-op b,.np-fila-imp,.cobro-total,#modal-cuenta span:last-child,.ep-total,#ep-total{font-family:'JetBrains Mono',Consolas,monospace!important;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* M8: detalle de caja: rótulo por día y pie con aire */
+.cj-dia{margin:14px 0 0;padding-bottom:2px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.09em;color:var(--TEN)}
+.cj-modal-pie{display:flex;justify-content:flex-end;padding:12px 16px 16px}
+/* M11: el acompañamiento elegido, lleno */
+.pm-op.on,.pm-ops-chips .pm-op.on{background:var(--B)!important;border-color:var(--B)!important;color:var(--AC-c)!important}
+.pm-op.on b{color:var(--AC-c)!important}
+/* M13: la acción principal de la tarjeta siempre en su renglón, a todo el ancho */
+.v2-c-foot .v2-acc{flex:1 1 100%;margin-left:0;order:9}
+/* M14: Apariencia con el mismo título que las otras secciones; Guardar fijo si hay cambios */
+.ap-tit{font-size:17px;font-weight:700;text-transform:none;letter-spacing:normal;color:var(--T);margin-bottom:8px}
+.cfg-guardar.cfg-sucio{position:fixed;left:0;right:0;bottom:0;z-index:50;margin:0;padding:12px 24px;background:var(--SF);border-top:1px solid var(--LIN);justify-content:flex-end}
+.cfg-guardar.cfg-sucio .cfg-guardar-btn{box-shadow:none}
+/* M15: roles sin colores */
+.urb.ra,.urb.rc,.urb.rco,.urb.rm{background:transparent!important;border:1px solid var(--LIN);color:var(--TEN)!important}
+.ua.ra,.ua.rc,.ua.rco,.ua.rm{background:var(--SOL)!important;color:var(--T)!important}
+#modal-cuenta .modal-actions{flex-wrap:wrap}
+#modal-cuenta .modal-actions>button{flex:1 1 auto}
+/* ===== Licencia (O): cartel, ingreso, Configuración y ventana ===== */
+.aviso-licencia{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:10px 24px 0;padding:10px 16px;background:var(--SF);border:1px solid var(--LIN);border-left:4px solid var(--TEN);color:var(--T);font-size:13px}
+.aviso-licencia[hidden],.login-licencia[hidden]{display:none!important}
+.aviso-licencia.grave,.login-licencia.grave{border-color:var(--RD);border-left-color:var(--RD)}
+.aviso-licencia span{flex:1 1 280px}
+.aviso-licencia-btn{background:var(--SOL)!important;border:1px solid var(--SOL)!important;color:var(--T)!important;padding:7px 12px;font-weight:600;cursor:pointer;white-space:nowrap;font-size:13px}
+.login-licencia{display:flex;flex-direction:column;gap:8px;margin-top:14px;padding:10px 12px;border:1px solid var(--LIN);border-left:4px solid var(--TEN);font-size:12.5px;line-height:1.45;color:var(--T)}
+.login-licencia .aviso-licencia-btn{align-self:flex-start}
+.cfg-licencia-estado{font-size:13px;line-height:1.5;color:var(--T);margin-bottom:12px}
+.cfg-licencia-dato{font-size:12px;color:var(--TEN);margin-top:4px}
+.cfg-licencia .mbcancel{min-height:40px;padding:0 16px}
+.lic-modal{max-width:440px;width:100%}
+.lic-estado{font-size:13px;line-height:1.5;padding:10px 12px;border:1px solid var(--LIN);border-left:4px solid var(--TEN);margin:6px 0 14px}
+.lic-estado.grave{border-left-color:var(--RD)}
+.lic-codigo{display:flex;align-items:center;gap:10px;margin:4px 0 6px}
+.lic-codigo span{flex:1;font-family:'JetBrains Mono',Consolas,monospace;font-size:17px;letter-spacing:.04em;padding:8px 10px;background:var(--SF2,var(--SOL));user-select:all}
+.lic-codigo .mbcancel{min-height:38px;padding:0 14px}
+.lic-nota{font-size:12px;color:var(--TEN);line-height:1.45;margin-bottom:12px}
+.lic-texto{width:100%;font-family:'JetBrains Mono',Consolas,monospace;font-size:12px;resize:vertical;min-height:84px}
+@media (max-width:700px){.aviso-licencia{margin:10px 12px 0}}
+
+/* ===== Cambios del 10/12 (P) ===== */
+/* Un poco más redondeado (var --R, arriba); las etiquetas chicas, menos */
+.v2-est,.tbdg,.chip,.urb,.pnrol{border-radius:var(--R-chico)!important}
+/* Columnas de Pedidos y Cocina: título centrado, más grueso y encuadrado con su número */
+#ped-kanban .v2-col-h,#ped-entregados .v2-col-h,#coc-kanban .v2-col-h{position:relative;justify-content:center;align-items:center;gap:10px;
+  padding:10px 12px!important;margin-bottom:12px;min-height:0;border:1px solid var(--LIN);border-radius:var(--R)!important;background:var(--SF)}
+#ped-kanban .v2-col-h .v2-col-t,#ped-entregados .v2-col-h .v2-col-t,#coc-kanban .v2-col-h .v2-col-t,
+#ped-kanban .v2-col-h span:not(.v2-col-n),#coc-kanban .v2-col-h span:not(.v2-col-n){font-weight:700!important;font-size:14px!important;letter-spacing:.08em;color:var(--T)!important}
+#ped-kanban .v2-col-h .v2-col-n,#ped-entregados .v2-col-h .v2-col-n,#coc-kanban .v2-col-h .v2-col-n{font-size:18px!important;line-height:1}
+#ped-entregados .v2-col-h .v2-col-x{position:absolute;right:8px;top:50%;transform:translateY(-50%);margin:0;text-transform:none!important;letter-spacing:0!important;font-weight:500!important;font-size:12px!important}
+@media (max-width:980px){#ped-entregados .v2-col-h{border:none;background:none;padding:0!important}}
+/* Estados iguales en todas las pantallas: pendiente rojo, en preparación naranja, listo verde */
+.v2-est-PENDIENTE{color:var(--RD)!important;border-color:var(--RD)!important}
+.v2-est-PREPARACION{color:#f08c00!important;border-color:#f08c00!important}
+.v2-est-LISTO{color:var(--OK)!important;border-color:var(--OK)!important}
+/* Mesa con todo entregado: texto chico, no una barra llena */
+.cmd-aviso.cmd-aviso-cobrar{background:none!important;color:var(--OK)!important;padding:2px 0!important;font-size:13px!important;font-weight:600!important;border:none!important}
+.cmd-aviso.cmd-aviso-cobrar:before{content:'';display:inline-block;width:7px;height:7px;margin-right:7px;border-radius:50%!important;background:var(--OK);vertical-align:1px}
+/* Caja: Retiro o gasto debajo de los totales, de tamaño normal; Cerrar caja abajo a la derecha */
+.cj-acc{margin:12px 0 4px}
+.cj-acc .cj-b1{min-height:40px;padding:0 18px;cursor:pointer;font-weight:600}
+.cj-pie{display:flex;justify-content:flex-end;margin-top:20px;padding-top:16px;border-top:1px solid var(--LIN)}
+.cj-pie .cj-b2{min-height:42px;padding:0 22px;cursor:pointer;font-weight:600}
+/* Licencia en el ingreso: una franja que cruza la pantalla arriba (como mostrador), fuera del formulario */
+.login-licencia{position:fixed;top:0;left:0;right:0;z-index:5;margin:0;flex-direction:row!important;align-items:center;justify-content:space-between;gap:14px;
+  padding:10px 24px!important;background:var(--SF);border:none!important;border-bottom:1px solid var(--LIN)!important;border-left:none!important;border-radius:0!important;font-size:13.5px!important}
+.login-licencia.grave{border-bottom-color:var(--RD)!important;box-shadow:inset 0 -2px 0 var(--RD)}
+.login-licencia span{flex:1 1 auto}
+.login-licencia .aviso-licencia-btn{align-self:center!important;flex:none}
+@media (max-width:700px){
+  .login-licencia{flex-wrap:wrap;padding:10px 16px!important;font-size:12.5px!important}
+  .lw:has(.login-licencia:not([hidden])){padding-top:120px!important}
+}
+/* Manual: el botón Cerrar va dentro de la barra de arriba */
+.manual-cerrar{margin-left:auto;flex:none;background:var(--SOL);border:1px solid var(--SOL);color:var(--T);font:600 14px 'Space Grotesk',system-ui,sans-serif;padding:8px 16px;cursor:pointer}
+/* Celulares angostos: la barra de arriba entra entera (no se corre "Salir") */
+@media (max-width:480px){
+  .pnav{gap:8px}
+  .pnbrand{min-width:0;flex:1 1 auto;overflow:hidden}
+  .pntxt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .pnright{flex:none}
+  .pnuser{display:none!important}
+  /* Informe: cada fecha en su renglón, con su nombre al lado */
+  .inf-fechas{display:grid!important;grid-template-columns:auto 1fr;width:100%;row-gap:8px}
+  .inf-fechas input{width:100%;min-height:38px}
+}
+@media (max-width:380px){.pnrol{display:none!important}}
+@media (min-width:701px){.lw:has(.login-licencia:not([hidden])){padding-top:56px}}
+/* Mesas: el total arriba a la derecha, como en delivery y retiro; las etiquetas debajo */
+.cmd-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.cmd-head .cmd-total{font-size:17px!important;white-space:nowrap}
+.cmd-etiquetas{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0 2px}
+.cmd-etiquetas .v2-est{margin-right:0}
+.cmd-foot{justify-content:flex-start!important}
+.cmd-acciones{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+/* Reservas: los filtros (y el buscador) llegan hasta donde termina la lista, no hasta el formulario */
+@media (min-width:1000px){.res-filtros{margin-right:calc(460px + 12px)}}
 /* @@DISENO2-FIN@@ */
 </style>
 
@@ -1630,6 +1753,7 @@ body,button,input,select,textarea{font-family:'Space Grotesk','Segoe UI',system-
 <!-- LOGIN -->
 <div id="lview" class="lw">
   <div class="lbg"></div>
+  <div id="login-licencia" class="login-licencia" hidden></div>
   <div class="lbg-relleno" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:320px;height:320px;border-radius:50%;overflow:hidden;opacity:0.06;pointer-events:none;z-index:0"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23555'/%3E%3Ctext x='32' y='38' font-family='Arial,sans-serif' font-size='13' fill='%23fff' text-anchor='middle' font-weight='bold' letter-spacing='1'%3ELOGO%3C/text%3E%3C/svg%3E" style="width:100%;height:100%;object-fit:cover"></div>
   <div class="ck lbg-relleno" style="position:absolute;inset:0;opacity:.05"></div>
   <div class="lcard">
@@ -1660,18 +1784,25 @@ body,button,input,select,textarea{font-family:'Space Grotesk','Segoe UI',system-
     <button class="lbtn" id="lbtn" type="submit">Ingresar al panel</button>
     <div class="lerr" id="lerr">Usuario o contraseña incorrectos</div>
     </form>
-    <div id="demo-acceso" style="margin-top:16px;padding:14px;border:1px dashed rgba(var(--AC-rgb),.45);border-radius:8px;background:rgba(var(--AC-rgb),.06);font-family:'Inter',system-ui,sans-serif;letter-spacing:normal">
-      <div style="font-size:12px;font-weight:700;color:var(--Y);margin-bottom:4px">DEMO CON DATOS DE PRUEBA</div>
-      <div style="font-size:12px;color:rgba(var(--FG-rgb),.7);line-height:1.45;margin-bottom:10px">Entrá con cualquiera de los roles. Para ver el tiempo real, abrí otra pestaña y entrá con otro rol (por ejemplo Mozo en una y Cocina en la otra).</div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">
-        <button type="button" class="demo-rol" data-u="admin">Administrador</button>
+    <div id="demo-acceso">
+      <div class="demo-tit">Demo con datos de prueba · entrá como</div>
+      <div class="demo-roles">
+        <button type="button" class="demo-rol" data-u="admin">Admin</button>
         <button type="button" class="demo-rol" data-u="cajero">Cajero</button>
         <button type="button" class="demo-rol" data-u="cocina">Cocina</button>
         <button type="button" class="demo-rol" data-u="mozo">Mozo</button>
       </div>
-      <button type="button" onclick="GGDemo.reiniciar()" style="margin-top:10px;background:none;border:none;color:rgba(var(--FG-rgb),.45);font-size:11px;cursor:pointer;text-decoration:underline;font-family:inherit">Volver a cargar los datos de prueba</button>
+      <button type="button" class="demo-reset" onclick="GGDemo.reiniciar()">Volver a cargar los datos de prueba</button>
     </div>
-    <style>.demo-rol{padding:8px 6px;border-radius:6px;border:1px solid rgba(var(--FG-rgb),.18);background:rgba(var(--FG-rgb),.05);color:var(--FG);font-size:12px;font-weight:600;cursor:pointer;font-family:inherit}.demo-rol:hover{border-color:var(--Y);color:var(--Y)}</style>
+    <style>
+      #demo-acceso{margin-top:14px;padding:10px 12px;border:1px dashed var(--LIN);font-family:inherit}
+      #demo-acceso .demo-tit{font-size:11.5px;font-weight:600;color:var(--TEN);margin-bottom:8px;text-transform:uppercase;letter-spacing:.06em}
+      #demo-acceso .demo-roles{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+      .demo-rol{padding:9px 4px;border:1px solid var(--SOL);background:var(--SOL);color:var(--T);font-size:12.5px;font-weight:600;cursor:pointer;font-family:inherit}
+      .demo-rol:hover{border-color:var(--T)}
+      #demo-acceso .demo-reset{margin-top:8px;background:none;border:none;color:var(--TEN);font-size:11px;cursor:pointer;text-decoration:underline;font-family:inherit;padding:0}
+      @media (max-width:700px){.lcard{padding:20px 18px!important}.lcard .logo-row{margin-bottom:10px}}
+    </style>
     <script>document.querySelectorAll('.demo-rol').forEach(function(b){b.addEventListener('click',function(){document.getElementById('lu').value=b.dataset.u;document.getElementById('lp').value='demo';doLogin();});});</script>
     <div style="text-align:center;margin-top:14px;display:flex;flex-direction:column;gap:8px;align-items:center">
       <button onclick="abrirRecuperarPass()" style="background:none;border:none;color:rgba(var(--FG-rgb),.34);font-size:12px;cursor:pointer;font-family:'Inter',system-ui,sans-serif;letter-spacing:normal;text-decoration:underline">¿Olvidaste tu contraseña?</button>
@@ -1713,12 +1844,13 @@ body,button,input,select,textarea{font-family:'Space Grotesk','Segoe UI',system-
     </div>
   </div>
   <div class="stabs" id="stabs"></div>
+  <div id="aviso-licencia" class="aviso-licencia" role="status" hidden></div>
   <div id="aviso-listo" role="alert" style="display:none"></div>
   <div id="res-avisos-wrap" style="display:none"></div>
   <div class="pmain">
     <!-- PEDIDOS -->
     <div class="sp on" id="sp-pedidos">
-      <div class="aviso-caja" role="alert" style="display:none;margin-bottom:12px;padding:10px 14px;border-radius:8px;border:1px solid var(--RD);background:rgba(226,75,74,.1);color:var(--T);font-size:13px;font-family:'Inter',system-ui,sans-serif"></div>
+      <div class="aviso-caja" role="alert" style="display:none"></div>
       <!-- Los contadores viven en cada columna; la caja va como subtítulo. Se dejan ocultos para la lógica de siempre. -->
       <div class="s4 s5 v2-oculto" id="ped-stats-wrap">
         <button type="button" class="sc sc-btn" onclick="irAColumna(0)"><div class="scv" id="st-a">—</div><div class="scs" id="st-a-s"></div></button>
@@ -1841,7 +1973,7 @@ body,button,input,select,textarea{font-family:'Space Grotesk','Segoe UI',system-
 
     <!-- VENTAS -->
     <div class="sp" id="sp-ventas">
-      <div class="aviso-caja" role="alert" style="display:none;margin-bottom:12px;padding:10px 14px;border-radius:8px;border:1px solid var(--RD);background:rgba(226,75,74,.1);color:var(--T);font-size:13px;font-family:'Inter',system-ui,sans-serif"></div>
+      <div class="aviso-caja" role="alert" style="display:none"></div>
       <div style="display:none"><span id="st-v2"></span><span id="caja-cant"></span></div>
       <div class="ttl" style="margin-bottom:18px">Ventas</div>
 
@@ -1867,7 +1999,7 @@ body,button,input,select,textarea{font-family:'Space Grotesk','Segoe UI',system-
         <div style="background:var(--G);border:1px solid rgba(var(--FG-rgb),.07);border-radius:10px;padding:16px">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px">
             <div style="font-family:'Inter',system-ui,sans-serif;font-weight:700;font-size:15px;color:var(--Y);letter-spacing:normal">Informe de ventas</div>
-            <div style="display:flex;gap:7px;flex-wrap:wrap;align-items:center">
+            <div class="inf-fechas" style="display:flex;gap:7px;flex-wrap:wrap;align-items:center">
               <label for="inf-desde" style="font-size:11px;color:rgba(var(--FG-rgb),.6);font-family:'Inter',system-ui,sans-serif">Desde</label>
               <input type="date" id="inf-desde" onchange="setInforme()" style="background:var(--SF2);border:1px solid rgba(var(--FG-rgb),.15);color:var(--T);border-radius:5px;padding:5px 9px;font-size:11px;font-family:'Inter',system-ui,sans-serif;cursor:pointer">
               <label for="inf-hasta" style="font-size:11px;color:rgba(var(--FG-rgb),.6);font-family:'Inter',system-ui,sans-serif">hasta</label>
@@ -1893,8 +2025,8 @@ body,button,input,select,textarea{font-family:'Space Grotesk','Segoe UI',system-
       </div>
       <div class="res-filtros">
         <input type="date" id="res-fecha-filtro" class="v2-fecha" onchange="buscarReservasPorFecha()" title="Ver reservas de otra fecha" aria-label="Ver reservas de otra fecha">
-        <button type="button" class="v2-chip" onclick="cargarReservas()" title="Ver reservas de hoy">Hoy</button>
-        <button type="button" class="v2-chip" onclick="verReservasProximas()" title="Reservas de los próximos 7 días">Próximos 7 días</button>
+        <button type="button" class="v2-chip res-filtro" data-vista="hoy" onclick="cargarReservas()" title="Ver reservas de hoy">Hoy</button>
+        <button type="button" class="v2-chip res-filtro" data-vista="proximas" onclick="verReservasProximas()" title="Reservas de los próximos 7 días">Próximos 7 días</button>
         <input type="search" id="res-buscar" class="v2-buscar" placeholder="Buscar nombre o teléfono" aria-label="Buscar reservas por nombre o teléfono" onkeydown="if(event.key==='Enter')buscarReservasTexto()" onsearch="buscarReservasTexto()">
       </div>
       <div class="resg">
@@ -1902,18 +2034,21 @@ body,button,input,select,textarea{font-family:'Space Grotesk','Segoe UI',system-
           <div class="rlh"><span class="rlht" id="res-lista-titulo">Hoy</span><span class="rlh-cnt" id="res-cnt">cargando...</span></div>
           <div id="rlist-b"><div class="loading">Cargando reservas...</div></div>
         </div>
-        <div class="res-form" style="background:var(--G);border:1px solid rgba(var(--FG-rgb),.06);border-radius:7px;padding:14px">
+        <div class="res-form">
           <div id="res-form-titulo" style="font-family:'Inter',system-ui,sans-serif;font-weight:700;font-size:14px;color:var(--T);letter-spacing:normal;margin-bottom:11px">Nueva reserva</div>
           <div class="fg res-ancho"><label class="fl" for="res-nombre">Nombre *</label><input class="fi" type="text" id="res-nombre" maxlength="40" placeholder="Nombre del cliente" style="padding:8px 10px;font-size:13px"></div>
           <div class="form-r2">
             <div class="fg"><label class="fl" for="res-fecha">Fecha *</label><input class="fi" type="date" id="res-fecha" style="padding:8px 10px;font-size:13px" onchange="llenarHoraReserva(_cfgActual, 'res-fecha', 'res-hora')"></div>
-            <div class="fg"><label class="fl" for="res-hora">Hora *</label><select class="fi" id="res-hora" style="padding:8px 10px;font-size:13px"><option value="">Elegí la hora</option></select></div>
+            <div class="fg"><label class="fl" for="res-pers">Cantidad de personas *</label><input class="fi" type="number" id="res-pers" min="1" max="500" step="1" inputmode="numeric" placeholder="Ej: 4" autocomplete="off" style="padding:8px 10px;font-size:13px"></div>
           </div>
-          <div class="fg"><label class="fl" for="res-pers">Cantidad de personas *</label><input class="fi" type="number" id="res-pers" min="1" max="500" step="1" inputmode="numeric" placeholder="Ej: 4" autocomplete="off" style="padding:8px 10px;font-size:13px"></div>
+          <div class="fg res-ancho"><span class="fl" id="res-hora-tit">Hora *</span>
+            <select class="fi" id="res-hora" hidden aria-labelledby="res-hora-tit"><option value="">Elegí la hora</option></select>
+            <div id="res-hora-slots" class="res-hora-slots" role="group" aria-labelledby="res-hora-tit"></div>
+          </div>
           <div class="fg"><label class="fl" for="res-tel">Teléfono *</label><input class="fi" type="tel" id="res-tel" maxlength="30" placeholder="3447-000000" style="padding:8px 10px;font-size:13px"></div>
           <div class="fg res-ancho"><label class="fl" for="res-aclara">Motivo / aclaraciones <span style="color:rgba(var(--FG-rgb),.5);font-weight:400">(opcional)</span></label><input class="fi" type="text" id="res-aclara" placeholder="Ej: cumpleaños, silla para bebé" maxlength="200" style="padding:8px 10px;font-size:13px"></div>
-          <button id="res-btn-guardar" style="width:100%;padding:9px;background:var(--AC);color:var(--AC-c);border:none;border-radius:5px;font-size:14px;font-weight:700;cursor:pointer;font-family:'Inter',system-ui,sans-serif;font-weight:700;letter-spacing:normal" onclick="guardarReserva()">Registrar</button>
-          <button id="res-btn-cancelar-edicion" style="display:none;width:100%;margin-top:6px;padding:8px;background:none;color:rgba(var(--FG-rgb),.7);border:1px solid rgba(var(--FG-rgb),.2);border-radius:5px;font-size:12px;font-weight:700;cursor:pointer;font-family:'Inter',system-ui,sans-serif" onclick="cancelarEdicionRes()">Cancelar edición</button>
+          <button id="res-btn-guardar" class="mbsave" onclick="guardarReserva()">Registrar</button>
+          <button id="res-btn-cancelar-edicion" class="mbcancel" style="display:none" onclick="cancelarEdicionRes()">Cancelar edición</button>
         </div>
       </div>
     </div>
@@ -2052,6 +2187,13 @@ body,button,input,select,textarea{font-family:'Space Grotesk','Segoe UI',system-
           <label for="cfg-imprimir-cocina" style="font-size:13px;color:rgba(var(--FG-rgb),.8);cursor:pointer;font-family:'Inter',system-ui,sans-serif">Imprimir en cocina cada pedido nuevo apenas llega (mesas, retiro y delivery)</label>
         </div>
         <div style="font-size:12px;color:rgba(var(--FG-rgb),.45);font-family:'Inter',system-ui,sans-serif">Imprime el aparato que tenga abierta la pantalla de Cocina, con la impresora conectada. Dejalo apagado si en cocina trabajan solo con la pantalla: igual cada pedido tiene su botón para imprimir. Qué categorías no pasan por cocina (bebidas) se elige en Gestor de menú.</div>
+      </div>
+
+      <!-- LICENCIA -->
+      <div class="cfg-bloque cfg-ancho cfg-licencia">
+        <div class="ap-tit">Licencia</div>
+        <div id="cfg-licencia-estado" class="cfg-licencia-estado">Cargando…</div>
+        <button type="button" class="mbcancel" onclick="abrirLicencia()">Ver o activar la licencia</button>
       </div>
 
       <!-- BOTONES -->
@@ -2474,6 +2616,7 @@ function pedirDato(mensaje, opc) {
       + '<div id="pd-ayuda" style="font-size:12px;color:rgba(var(--FG-rgb),.55);min-height:16px;margin-bottom:12px">' + esc(opc.ayuda || '') + '</div>'
       + '<div class="modal-actions">'
       + '<button class="mbsave" data-ok="1"' + (opc.peligro ? ' style="background:var(--RD);color:#fff"' : '') + '>' + esc(opc.boton || 'GUARDAR') + '</button>'
+      + (opc.botonSinValor ? '<button class="mbcancel" data-ok="vacio">' + esc(opc.botonSinValor) + '</button>' : '')
       + '<button class="mbcancel" data-ok="0">Volver</button>'
       + '</div></div>';
     const inp = fondo.querySelector('#pd-input');
@@ -2502,7 +2645,7 @@ function pedirDato(mensaje, opc) {
       if (ev.target === fondo) return cerrar(null);
       const b = ev.target.closest('button[data-ok]');
       if (!b) return;
-      if (b.dataset.ok === '1') aceptar(); else cerrar(null);
+      if (b.dataset.ok === '1') aceptar(); else cerrar(b.dataset.ok === 'vacio' ? '' : null);
     });
     document.addEventListener('keydown', teclas);
     document.body.appendChild(fondo);
@@ -2757,6 +2900,7 @@ async function _entrarAlPanel(usuario) {
 // directo al panel. Si la sesión venció o el usuario fue desactivado, el
 // servidor responde 401 y se queda en la pantalla de ingreso.
 async function _retomarSesion() {
+  cargarLicencia();
   try {
     const inicio = await fetch(API + '/usuarios/inicio').then(r => r.ok ? r.json() : {});
     if (inicio.necesitaAdmin) { _mostrarPrimerAdmin(); return; }
@@ -2875,6 +3019,7 @@ setInterval(async () => {
 let _refreshInterval = null; // intervalo global para evitar duplicados
 
 async function cargarTodo() {
+  cargarLicencia();
   // Traer el color y modo del local ANTES que nada, así el panel se ve con el
   // diseño correcto desde que entrás, sin esperar a abrir Configuración.
   try {
@@ -2955,7 +3100,6 @@ if (!window._visListo) {
       if (id === 'sp-pedidos') cargarPedidos();
       else if (id === 'sp-cocina') { cargarCocina(); cargarPedidos(); }
       else if (id === 'sp-reservas') refrescarVistaReservas();
-      else cargarVentaResumen();
       try { cargarVentaResumen(); } catch(e) {}
     });
   }
@@ -2965,6 +3109,7 @@ if (!window._visListo) {
     if (refreshSecs <= 0) {
       refreshSecs = 30;
       refrescarConfigActual();
+      cargarLicencia();
       const sp = document.querySelector('.sp.on');
       if (!sp) { updateCd(); return; }
       const id = sp.id;
@@ -2978,25 +3123,126 @@ if (!window._visListo) {
   }, 1000);
 }
 
+// ===== Licencia (igual que mostrador) =====
+// Sin licencia válida el servidor deja mirar pero no cargar ni cobrar. Acá se muestra el
+// cartel de arriba (prueba, vencimiento cerca, solo mirar), el estado en Configuración y
+// la ventana para pegar la licencia. El estado es público: se ve también en el ingreso.
+let _licencia = null;
+async function cargarLicencia() {
+  try {
+    const r = await fetch(API + '/licencia/estado');
+    if (!r.ok) return;
+    _licencia = await r.json();
+  } catch (e) { return; }
+  _pintarLicencia();
+}
+function _pintarLicencia() {
+  const l = _licencia;
+  if (!l) return;
+  const grave = !l.puedeTrabajar || l.avisoGrave;
+  const boton = '<button type="button" class="aviso-licencia-btn" onclick="abrirLicencia()">Activar licencia</button>';
+  const cartel = document.getElementById('aviso-licencia');
+  if (cartel) {
+    cartel.hidden = !l.aviso;
+    cartel.classList.toggle('grave', grave);
+    if (l.aviso) cartel.innerHTML = '<span>' + esc(l.aviso) + '</span>' + (l.estado === 'ACTIVA' ? '' : boton);
+  }
+  const ingreso = document.getElementById('login-licencia');
+  if (ingreso) {
+    const texto = l.puedeTrabajar ? (l.estado === 'PRUEBA' ? l.aviso : '') : l.mensaje;
+    ingreso.hidden = !texto;
+    ingreso.classList.toggle('grave', grave);
+    if (texto) ingreso.innerHTML = '<span>' + esc(texto) + '</span>' + boton;
+  }
+  const cfg = document.getElementById('cfg-licencia-estado');
+  if (cfg) {
+    cfg.innerHTML = '<div>' + esc(l.mensaje || '') + '</div>'
+      + (l.negocio ? '<div class="cfg-licencia-dato">A nombre de <b>' + esc(l.negocio) + '</b>' + (l.numero ? ' · licencia N° ' + esc(l.numero) : '') + '</div>' : '')
+      + '<div class="cfg-licencia-dato">Versión ' + esc(l.version || '') + '</div>';
+  }
+}
+/** Ventana con el código de esta compu (para pedir la licencia) y el lugar para pegarla. */
+function abrirLicencia() {
+  const l = _licencia || {};
+  const viejo = document.getElementById('modal-licencia');
+  if (viejo) viejo.remove();
+  const m = document.createElement('div');
+  m.id = 'modal-licencia';
+  m.className = 'modal-bg';
+  m.style.display = 'flex';
+  m.innerHTML = `<div class="modal lic-modal" role="dialog" aria-modal="true" aria-labelledby="lic-tit">
+    <div class="modal-title" id="lic-tit">Licencia del Gestor</div>
+    <div class="lic-estado${l.puedeTrabajar === false ? ' grave' : ''}">${esc(l.mensaje || 'No se pudo leer el estado de la licencia.')}</div>
+    <div class="fl">Código de esta compu</div>
+    <div class="lic-codigo"><span id="lic-codigo">${esc(l.codigoCompu || '—')}</span>
+      <button type="button" class="mbcancel" onclick="copiarCodigoLicencia()">Copiar</button></div>
+    <div class="lic-nota">Mandale este código a LYNXA Sistemas para que te haga la licencia. Cuando la recibas, pegala acá abajo completa.</div>
+    <label class="fl" for="lic-texto">Licencia</label>
+    <textarea class="fi lic-texto" id="lic-texto" rows="4" placeholder="LYNXA1.…" spellcheck="false" autocomplete="off"></textarea>
+    <div class="lerr" id="lic-err"></div>
+    <div class="modal-actions">
+      <button type="button" class="mbcancel" onclick="document.getElementById('modal-licencia').remove()">Cerrar</button>
+      <button type="button" class="mbsave" id="lic-btn" onclick="activarLicencia()">Activar</button>
+    </div>
+  </div>`;
+  m.addEventListener('click', ev => { if (ev.target === m) m.remove(); });
+  document.body.appendChild(m);
+  setTimeout(() => { const t = document.getElementById('lic-texto'); if (t) t.focus(); }, 50);
+}
+async function copiarCodigoLicencia() {
+  const codigo = (_licencia && _licencia.codigoCompu) || '';
+  try { await navigator.clipboard.writeText(codigo); toast('Código copiado', 'ok'); }
+  catch (e) {
+    // Sin permiso de portapapeles (por ejemplo, entrando por la red sin https): se selecciona para copiar a mano.
+    const el = document.getElementById('lic-codigo');
+    const r = document.createRange(); r.selectNodeContents(el);
+    const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    toast('Copialo con Ctrl+C', 'ok');
+  }
+}
+async function activarLicencia() {
+  const texto = (document.getElementById('lic-texto').value || '').trim();
+  const err = document.getElementById('lic-err');
+  const btn = document.getElementById('lic-btn');
+  err.textContent = ''; err.style.display = 'none';
+  if (!texto) { err.textContent = 'Pegá el texto de la licencia.'; err.style.display = 'block'; return; }
+  btn.disabled = true;
+  try {
+    const r = await fetch(API + '/licencia/activar', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ texto }) });
+    const datos = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(datos.message || datos.error || 'No se pudo activar la licencia.');
+    _licencia = datos;
+    _pintarLicencia();
+    document.getElementById('modal-licencia').remove();
+    toast('Licencia activada', 'ok');
+  } catch (e) {
+    err.textContent = e.message; err.style.display = 'block';
+  } finally {
+    btn.disabled = false;
+  }
+}
+
 // Stats
 /** "Venta de la caja": lo cobrado en la caja abierta (en $0 con la caja cerrada). */
 const HORAS_PARA_AVISAR_CAJA = 24;
 
 /** Si la caja lleva más de un día abierta, avisa en Pedidos y Ventas para que la cierren. */
-async function _avisarCajaVieja() {
-  let c;
-  try { c = await api('/ventas/caja'); } catch(e) { return; }
+function _avisarCajaVieja(c) {
   const desde = c && c.abierta !== false && c.abiertaDesde ? new Date(c.abiertaDesde) : null;
   const vieja = desde && (Date.now() - desde.getTime()) > HORAS_PARA_AVISAR_CAJA * 3600000;
   document.querySelectorAll('.aviso-caja').forEach(el => {
     el.style.display = vieja ? '' : 'none';
-    if (vieja) el.innerHTML = '<b>La caja está abierta desde el ' + fechaDMA(c.abiertaDesde) + ' a las ' + hora24(c.abiertaDesde) + '.</b> Cerrala en Ventas para empezar el día con una caja nueva.';
+    if (!vieja) return;
+    const dias = Math.floor((Date.now() - desde.getTime()) / 86400000);
+    const hace = dias >= 2 ? 'hace ' + dias + ' días' : 'hace más de 24 horas';
+    el.innerHTML = '<span><b>La caja está abierta ' + hace + '</b> (desde el ' + fechaDMA(c.abiertaDesde) + ' a las ' + hora24(c.abiertaDesde) + '). '
+      + 'Cerrala y abrí una nueva para que las ventas de cada día no se mezclen.</span>'
+      + (_puede('ADMIN', 'CAJERO') ? '<button type="button" class="aviso-caja-btn" onclick="gSP(\'ventas\')">Ir a cerrar la caja</button>' : '');
   });
 }
 
 async function cargarVentaResumen() {
   if (['ADMIN', 'CAJERO'].indexOf(currentRol) === -1) return;
-  _avisarCajaVieja();
   // "Venta de la caja": lo cobrado en la caja abierta, desde que se abrió (aunque pase de un
   // día a otro). Con la caja cerrada queda en $0. El total de un día está en el Informe.
   try {
@@ -3864,7 +4110,7 @@ function renderEpCatalogo() {
   const q = _epNorm(document.getElementById('ep-buscar').value.trim());
   const chips = (mas.length ? [['__mas', 'Más pedidos']] : []).concat(cats.map(c => [c, c]));
   document.getElementById('ep-cats').innerHTML = chips.map(([k, txt]) =>
-    `<button type="button" class="ep-cat${!q && _epCat === k ? ' on' : ''}" onclick="elegirCatEp('${jsq(k)}')">${esc(txt)}</button>`).join('');
+    `<button type="button" class="ep-cat${!q && _epCat === k ? ' on' : ''}" onclick="elegirCatEp('${jsq(k)}')">${esc(_mayus(txt))}</button>`).join('');
   let lista;
   if (q) lista = activos.filter(p => _epNorm(p.nombre).includes(q) || _epNorm(p.categoria).includes(q)).slice(0, 40);
   else if (_epCat === '__mas') lista = mas;
@@ -3874,7 +4120,7 @@ function renderEpCatalogo() {
     + (imgSegura(p.imagenUrl)
         ? `<img class="ep-foto" src="${esc(imgLiviana(p.imagenUrl, 120))}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`
         : `<span class="ep-foto ep-foto-vacia">${IMG_PLACEHOLDER}</span>`)
-    + `<span class="ep-nom"><span>${esc(p.nombre)}</span><span class="ep-precio">${precioMostrarNp(p)}${q ? ' · ' + esc(p.categoria || '') : ''}</span></span>`
+    + `<span class="ep-nom"><span>${esc(_mayus(p.nombre))}</span><span class="ep-precio">${precioMostrarNp(p)}${q ? ' · ' + esc(_mayus(p.categoria || '')) : ''}</span></span>`
     + `<button type="button" class="btn-agregar" aria-label="Agregar ${esc(p.nombre)}" onclick="tocarProductoEp(${p.id})">Agregar</button></div>`
   ).join('') || `<div class="ep-ayuda" style="padding:8px 0">${q ? 'No hay platos con “' + esc(document.getElementById('ep-buscar').value.trim()) + '”.' : 'No hay platos en esta categoría.'}</div>`;
 }
@@ -3914,14 +4160,14 @@ function _opcionesDelPlato(producto) {
     let tam = tamanos.length === 1 ? tamanos[0] : null, aco = null;
     const desc = String(producto.descripcion || '').replace(/\s*\[acomp:[^\]]+\]/g, '').replace(/\s*\[acomp-ops:[^\]]+\]/g, '').trim();
     const img = imgSegura(producto.imagenUrl);
-    const fila = (o, i, tipo, sel) => `<button type="button" class="pm-op${sel ? ' on' : ''}" data-tipo="${tipo}" data-i="${i}"><span>${esc(o.nombre)}</span>${o.precio != null ? `<b>${pesos(o.precio)}</b>` : ''}</button>`;
+    const fila = (o, i, tipo, sel) => `<button type="button" class="pm-op${sel ? ' on' : ''}" data-tipo="${tipo}" data-i="${i}"><span>${esc(_mayus(o.nombre))}</span>${o.precio != null ? `<b>${pesos(o.precio)}</b>` : ''}</button>`;
     const dibujar = () => {
       const listo = (!tamanos.length || tam) && (!acomps.length || aco);
       const precio = tam ? Number(tam.precio) || 0 : producto.precio;
       m.innerHTML = `<div class="pm" role="dialog" aria-modal="true" aria-label="${esc(producto.nombre)}">
           ${img ? `<img class="pm-img" src="${esc(imgLiviana(img, 800))}" alt="${esc(producto.nombre)}">` : ''}
           <div class="pm-body">
-            <div class="pm-nom">${esc(producto.nombre)}</div>
+            <div class="pm-nom">${esc(_mayus(producto.nombre))}</div>
             ${desc ? `<div class="pm-desc">${esc(desc)}</div>` : ''}
             ${tamanos.length ? `<div class="pm-tit">${acomps.length ? 'Tamaño' : 'Elegí el tamaño'}</div><div class="pm-ops">${tamanos.map((o, i) => fila(o, i, 't', tam === o)).join('')}</div>` : ''}
             ${acomps.length ? `<div class="pm-tit">Acompañamiento</div><div class="pm-ops pm-ops-chips">${acomps.map((n, i) => fila({ nombre: n }, i, 'a', aco === n)).join('')}</div>` : ''}
@@ -4321,7 +4567,7 @@ async function verCuentaMesa(mesa, pedidoId) {
       <div style="font-size:13px;line-height:1.7;max-height:45vh;overflow:auto">${lineas.join('') || 'Sin productos'}${dtos ? '<div class="dto-lineas">' + dtos + '</div>' : ''}</div>
       <div style="display:flex;justify-content:space-between;margin-top:10px;padding-top:8px;border-top:1px solid rgba(var(--FG-rgb),.15);font-family:'Inter',system-ui,sans-serif;font-weight:700;font-size:22px;color:var(--Y)"><span>Total</span><span>${pesos(total)}</span></div>
       ${pagado > 0 ? `<div style="font-size:12px;color:var(--OK);text-align:right">Ya pagado: ${pesos(pagado)} · Falta: ${pesos(total - pagado)}</div>` : ''}
-      <div class="modal-actions"><button class="mbcancel" onclick="document.getElementById('modal-cuenta').remove()">Cerrar</button>${pedidoId && deLaMesa.length ? `<button class="mbsave mb-suave" onclick="imprimirTicketCliente(${pedidoId})">Imprimir</button>` : ''}${descontable ? `<button class="mbsave mb-suave" onclick="document.getElementById('modal-cuenta').remove();abrirDescuento(${pedidoId}, () => verCuentaMesa('${jsq(String(mesa))}', ${pedidoId}))">Descuento</button>` : ''}${cobrable ? `<button class="mbsave" onclick="document.getElementById('modal-cuenta').remove();cobrarMesa(${cobrable.id})">Cobrar</button>` : ''}</div>
+      <div class="modal-actions"><button class="mbcancel" onclick="document.getElementById('modal-cuenta').remove()">Cerrar</button>${pedidoId && deLaMesa.length ? `<button class="mbsave mb-suave" onclick="imprimirTicketCliente(${pedidoId})">Imprimir</button>` : ''}${descontable ? `<button class="mbsave mb-suave" onclick="document.getElementById('modal-cuenta').remove();abrirDescuento(${pedidoId}, () => verCuentaMesa('${jsq(String(mesa))}', ${pedidoId}))">Descuento</button>` : ''}${cobrable ? `<button class="mbsave cobro-btn" onclick="document.getElementById('modal-cuenta').remove();cobrarMesa(${cobrable.id})">Cobrar</button>` : ''}</div>
     </div>`;
   m.addEventListener('click', ev => { if (ev.target === m) m.remove(); });
   document.body.appendChild(m);
@@ -4550,8 +4796,9 @@ function renderComanda(p) {
   const quien = _quienAtiende(p);
   let aviso = '';
   const faltan = activas.filter(d => _estadoVisible(p, d) !== 'ENTREGADO').reduce((a, d) => a + (d.cantidad || 0), 0);
+  // Todo entregado: una etiqueta como las de los estados, al lado de quién atiende.
+  const etiquetaCobrar = !cancelada && todoEntregado && !p.pagado ? '<span class="v2-est v2-est-LISTO">Para cobrar</span>' : '';
   if (cancelada) aviso = `<div class="cmd-aviso" style="background:rgba(226,75,74,.14);color:#f09595">Comanda cancelada${p.motivoCancelacion ? ' · ' + esc(p.motivoCancelacion) : ''}</div>`;
-  else if (todoEntregado && !p.pagado) aviso = `<div class="cmd-aviso" style="background:var(--OK);color:var(--OK-c)">${currentRol === 'MOZO' ? 'Todo entregado · Avisale al cajero para cobrar' : 'Todo entregado · lista para cobrar'}</div>`;
   else if (p.pagado) aviso = `<div class="cmd-aviso" style="background:rgba(var(--FG-rgb),.08);color:var(--T)">Cobrada · falta${faltan === 1 ? '' : 'n'} llevar ${faltan} plato${faltan === 1 ? '' : 's'}</div>`;
 
   const iconos = [];
@@ -4572,12 +4819,13 @@ function renderComanda(p) {
   }
   // Igual que las tarjetas de retiro y delivery: arriba la mesa, abajo el total con los íconos y los botones.
   return `<div class="cmd${cancelada ? ' cmd-cancelada' : ''}${hayListo ? ' cmd-listo' : ''}" id="cmd-${p.id}">
-    <div class="cmd-head"><span class="cmd-mesa">Mesa ${esc(p.mesa)}</span><span style="display:inline-flex;gap:5px;align-items:center;flex-wrap:wrap;justify-content:flex-end">${_badgeOtroDia(p)}${_badgePagado(p)}</span></div>
+    <div class="cmd-head"><span class="cmd-mesa">Mesa ${esc(p.mesa)}</span><span class="cmd-total">${pesos(p.total)}</span></div>
     <div class="cmd-sub"><span>${quien ? quien + ' · ' : ''}desde ${desde}</span></div>
+    ${etiquetaCobrar || _badgeOtroDia(p) || _badgePagado(p) ? `<div class="cmd-etiquetas">${etiquetaCobrar}${_badgeOtroDia(p)}${_badgePagado(p)}</div>` : ''}
     <div class="cmd-body">${_cuerpoComanda(p, tarjetas, cancelada)}</div>
     ${aviso}
     ${!cancelada && (p.descuentos || []).length ? '<div class="dto-lineas dto-lineas-card">' + _lineasDescuento(p.descuentos) + '</div>' : ''}
-    <div style="display:flex;justify-content:space-between;align-items:center"><span class="cmd-total">${pesos(p.total)}</span>${iconos.length ? '<span style="display:inline-flex;gap:5px">' + iconos.join('') + '</span>' : ''}</div>
+    ${iconos.length ? '<div class="cmd-acciones">' + iconos.join('') + '</div>' : ''}
     <div class="cmd-foot">${botones.join('')}</div>
   </div>`;
 }
@@ -5524,7 +5772,7 @@ function buildNpMenu() {
   const cats = [...new Set(todosProductos.map(p => p.categoria))];
   const cr = document.getElementById('np-cats'); cr.innerHTML = '';
   cats.forEach((cat, i) => {
-    const b = document.createElement('button'); b.className = 'mg-cat' + (i===0?' on':''); b.textContent = cat;
+    const b = document.createElement('button'); b.className = 'mg-cat' + (i===0?' on':''); b.textContent = _mayus(cat);
     b.onclick = () => { document.querySelectorAll('#np-cats .mg-cat').forEach(x => x.classList.remove('on')); b.classList.add('on'); const bu = document.getElementById('np-buscar'); if (bu) bu.value = ''; renderNpProds(cat); };
     cr.appendChild(b);
   });
@@ -5651,6 +5899,8 @@ function renderNpCart() {
 // Sin horarios de atención (H1): se ofrece cualquier hora desde media hora más
 // hasta las 5:45 de la madrugada; quien carga el pedido conoce el horario del local.
 let npSlotSel = null;
+let npSlotsTodos = false;
+const NP_HORAS_A_LA_VISTA = 8; // cuatro horas, de a media hora
 function _npHorasLibres() {
   const ahora = new Date();
   // La madrugada (antes de las 6) es la continuación de la noche: se cuenta como +24 h.
@@ -5667,9 +5917,14 @@ function _npHorasLibres() {
 function npBuildSlots() {
   const cont = document.getElementById('np-slots');
   if (!cont) return;
-  const horas = _npHorasLibres();
+  const todas = _npHorasLibres();
   // Una hora elegida que ya pasó deja de valer.
-  if (npSlotSel && npSlotSel !== 'ASAP' && !horas.includes(npSlotSel)) npSlotSel = null;
+  if (npSlotSel && npSlotSel !== 'ASAP' && !todas.includes(npSlotSel)) npSlotSel = null;
+  // De entrada solo las próximas horas, para que la comanda quede a la vista;
+  // el resto aparece con "Ver más horarios". Una hora elegida más tarde se ve igual.
+  const elegidaLejos = npSlotSel && todas.indexOf(npSlotSel) >= NP_HORAS_A_LA_VISTA;
+  const verTodas = npSlotsTodos || elegidaLejos;
+  const horas = verTodas ? todas : todas.slice(0, NP_HORAS_A_LA_VISTA);
   const turno = h => { const n = Number(h.substring(0, 2)); return n < 6 ? 'Madrugada' : n < 16 ? 'Mediodía' : n < 20 ? 'Tarde' : 'Noche'; };
   const grupos = [];
   horas.forEach(h => {
@@ -5678,7 +5933,13 @@ function npBuildSlots() {
     grupos[grupos.length - 1].horas.push(h);
   });
   cont.innerHTML = grupos.map(g => `<div class="np-slot-turno">${g.t}</div><div class="np-slot-grilla">${g.horas.map(h =>
-    `<button type="button" class="np-slot${h === npSlotSel ? ' on' : ''}" onclick="npElegirHora('${h}')">${h}</button>`).join('')}</div>`).join('');
+    `<button type="button" class="np-slot${h === npSlotSel ? ' on' : ''}" onclick="npElegirHora('${h}')">${h}</button>`).join('')}</div>`).join('')
+    + (todas.length > NP_HORAS_A_LA_VISTA && !elegidaLejos
+      ? `<button type="button" class="np-slot-mas" onclick="npVerMasHoras()">${verTodas ? 'Ver menos horarios' : 'Ver más horarios'}</button>` : '');
+}
+function npVerMasHoras() {
+  npSlotsTodos = !npSlotsTodos;
+  npBuildSlots();
 }
 function _npPintarAsap(activo) {
   const asap = document.getElementById('np-asap');
@@ -6206,14 +6467,16 @@ function _avisosDelInforme(d) {
   const anuladas = d.anuladas || [];
   const cancel = d.cancelacionesConEntregados || [];
   if (!anuladas.length && !cancel.length) return '';
+  // En un período de varios días, cada aviso lleva el día además de la hora.
+  const cuando = iso => d.desde !== d.hasta ? _momentoCaja(iso) : hora24(iso);
   let html = '<div style="margin-top:12px;padding-top:10px;border-top:1px solid rgba(var(--FG-rgb),.1)">';
   if (anuladas.length) {
     html += '<div style="font-size:10px;font-weight:700;letter-spacing:normal;color:var(--RD);margin-bottom:4px">Cobros anulados</div>'
-      + anuladas.map(a => `<div style="font-size:11.5px;color:rgba(var(--FG-rgb),.8);padding:3px 0">${hora24(a.anuladaEn)} · #${a.pedidoId || ''} ${a.mesa ? '· Mesa ' + esc(a.mesa) : (a.nombreCliente ? '· ' + esc(a.nombreCliente) : '')} · <s>${pesos(a.total)}</s><br><span style="color:rgba(var(--FG-rgb),.6)">${esc(a.anuladaPor || '')}: “${esc(a.motivo || '')}”</span></div>`).join('');
+      + anuladas.map(a => `<div style="font-size:11.5px;color:rgba(var(--FG-rgb),.8);padding:3px 0">${cuando(a.anuladaEn)} · #${a.pedidoId || ''} ${a.mesa ? '· Mesa ' + esc(a.mesa) : (a.nombreCliente ? '· ' + esc(a.nombreCliente) : '')} · <s>${pesos(a.total)}</s><br><span style="color:rgba(var(--FG-rgb),.6)">${esc(a.anuladaPor || '')}: “${esc(a.motivo || '')}”</span></div>`).join('');
   }
   if (cancel.length) {
     html += '<div style="font-size:10px;font-weight:700;letter-spacing:normal;color:var(--RD);margin:6px 0 4px">Mesas canceladas con platos entregados</div>'
-      + cancel.map(c => `<div style="font-size:11.5px;color:rgba(var(--FG-rgb),.8);padding:3px 0">${hora24(c.canceladoEn)} · Mesa ${esc(c.mesa || '')} · ${pesos(c.entregado)} entregado sin cobrar<br><span style="color:rgba(var(--FG-rgb),.6)">${esc(c.canceladoPor || '')}: “${esc(c.motivo || '')}”</span></div>`).join('');
+      + cancel.map(c => `<div style="font-size:11.5px;color:rgba(var(--FG-rgb),.8);padding:3px 0">${cuando(c.canceladoEn)} · Mesa ${esc(c.mesa || '')} · ${pesos(c.entregado)} entregado sin cobrar<br><span style="color:rgba(var(--FG-rgb),.6)">${esc(c.canceladoPor || '')}: “${esc(c.motivo || '')}”</span></div>`).join('');
   }
   return html + '</div>';
 }
@@ -6292,8 +6555,23 @@ function _cuadroCaja(s, extra) {
     const dif = Number(s.diferencia) || 0;
     arqueo = `<div class="cj-arqueo"${dif < 0 ? ' style="color:#f09595"' : ''}>Se contaron <b>${pesos(s.efectivoContado)}</b>: ${dif === 0 ? 'cerró justo.' : (dif < 0 ? 'faltaron ' : 'sobraron ') + pesos(Math.abs(dif)) + '.'}</div>`;
   }
-  const botones = abierta && extra.conBotones
-    ? `<div class="cj-btns"><button class="cj-b1" onclick="registrarMovimientoCaja()">Retiro o gasto</button><button class="cj-b2" onclick="cerrarCaja()">Cerrar caja</button></div>` : '';
+  const conBotones = abierta && extra.conBotones;
+  const botonMovimiento = conBotones ? '<div class="cj-acc"><button class="cj-b1" onclick="registrarMovimientoCaja()">Retiro o gasto</button></div>' : '';
+  const botonCerrar = conBotones ? '<div class="cj-pie"><button class="cj-b2" onclick="cerrarCaja()">Cerrar caja</button></div>' : '';
+  // Si la caja abarca más de un día, las filas llevan solo la hora y cada día arranca
+  // con su rótulo ("mar 08/12"); así la columna de horas queda pareja.
+  const diaDe = x => String(x || '').substring(0, 10);
+  const variosDias = new Set([refDia, ...ventas.map(v => diaDe(v.fecha))].filter(Boolean)).size > 1
+    || (s.movimientos || []).some(m => diaDe(m.fechaHora) && diaDe(m.fechaHora) !== refDia);
+  const rotuloDeDia = () => {
+    let anterior = null;
+    return dia => {
+      if (!variosDias || !dia || dia === anterior) return '';
+      anterior = dia;
+      return `<div class="cj-dia">${fechaCorta(dia)}</div>`;
+    };
+  };
+  const rotuloVenta = rotuloDeDia();
   const filas = ventas.map(v => {
     const quien = v.mesa ? 'Mesa ' + esc(v.mesa) + (v.mozoNombre ? ' · ' + esc(v.mozoNombre) : '') : esc(v.nombreCliente || ('#' + v.pedidoId));
     const quienes = [v.mozoNombre ? 'Atendió: ' + esc(v.mozoNombre) : '', v.cobradoPor ? 'Cobró: ' + esc(v.cobradoPor) : ''].filter(Boolean).join(' · ');
@@ -6303,8 +6581,8 @@ function _cuadroCaja(s, extra) {
       ? `<div>Corregido: antes ${ETIQUETA_PAGO[v.metodoPagoOriginal] || v.metodoPagoOriginal}${v.corregidoPor ? ', por ' + esc(v.corregidoPor) : ''}.</div>` : '';
     const acciones = corregible
       ? `<div class="cj-acc"><button onclick="corregirCobro(${v.id}, '${v.metodoPago}', '${v.tipoPedido || ''}')">Corregir medio de pago</button><button class="cj-rojo" onclick="anularCobro(${v.id}, ${Number(v.total) || 0}, '${jsq(v.mesa ? 'Mesa ' + v.mesa : (v.nombreCliente || '#' + v.pedidoId))}')">Anular cobro</button></div>` : '';
-    return `<div class="cj-cobro"><button type="button" class="cj-fila" onclick="_verCobro(this)" aria-expanded="false">
-        <span class="cj-h">${_horaConDia(v.fecha, v.hora, refDia)}</span><span class="cj-q">${quien}${tipo}<span class="cj-m2">${ETIQUETA_PAGO[v.metodoPago] || v.metodoPago}</span></span><span class="cj-m">${ETIQUETA_PAGO[v.metodoPago] || v.metodoPago}</span><span class="cj-t">${Number(v.descuento) > 0 ? '<s class="cj-sin-dto">' + pesos(Number(v.total) + Number(v.descuento)) + '</s>' : ''}${pesos(v.total)}</span>
+    return `${rotuloVenta(diaDe(v.fecha))}<div class="cj-cobro"><button type="button" class="cj-fila" onclick="_verCobro(this)" aria-expanded="false">
+        <span class="cj-h">${variosDias ? hora24(v.hora) : _horaConDia(v.fecha, v.hora, refDia)}</span><span class="cj-q">${quien}${tipo}<span class="cj-m2">${ETIQUETA_PAGO[v.metodoPago] || v.metodoPago}</span></span><span class="cj-m">${ETIQUETA_PAGO[v.metodoPago] || v.metodoPago}</span><span class="cj-t">${Number(v.descuento) > 0 ? '<s class="cj-sin-dto">' + pesos(Number(v.total) + Number(v.descuento)) + '</s>' : ''}${pesos(v.total)}</span>
       </button><div class="cj-mas" style="display:none">
         <div>Pedido #${v.pedidoId}${items ? ': ' + esc(items) : ''}.</div>
         ${Number(v.descuento) > 0 ? `<div>Cuenta ${pesos(Number(v.total) + Number(v.descuento))}, con descuento pagó <b>${pesos(v.total)}</b>.</div>` : ''}
@@ -6334,7 +6612,8 @@ function _cuadroCaja(s, extra) {
   (extra.cancelaciones || s.cancelacionesConEntregados || []).forEach(c => grises.push({ t: c.canceladoEn,
     txt: 'Mesa ' + esc(c.mesa || '') + ' cancelada con platos entregados · ' + esc(c.canceladoPor || '') + ': “' + esc(c.motivo || '') + '”', monto: pesos(c.entregado) + ' sin cobrar' }));
   grises.sort((x, y) => String(y.t).localeCompare(String(x.t)));
-  const filasGrises = grises.map(g => `<div class="cj-cobro cj-gris"><div class="cj-fila"><span class="cj-h">${_horaConDia(g.t, g.t, refDia)}</span><span class="cj-q" style="white-space:normal">${g.txt}</span><span class="cj-t">${g.monto}</span></div></div>`).join('');
+  const rotuloGris = rotuloDeDia();
+  const filasGrises = grises.map(g => `${rotuloGris(diaDe(g.t))}<div class="cj-cobro cj-gris"><div class="cj-fila"><span class="cj-h">${variosDias ? hora24(g.t) : _horaConDia(g.t, g.t, refDia)}</span><span class="cj-q" style="white-space:normal">${g.txt}</span><span class="cj-t">${g.monto}</span></div></div>`).join('');
   return `<div class="cj${abierta ? ' cj-abierta' : ''}">
     <div class="cj-head"><div><div class="cj-tit">${titulo}</div>${sub ? `<div class="cj-sub">${sub}</div>` : ''}</div>
       ${abierta ? '' : '<span class="cj-estado" style="color:rgba(var(--FG-rgb),.6);background:rgba(var(--FG-rgb),.07)">Cerrada</span>'}</div>
@@ -6344,10 +6623,11 @@ function _cuadroCaja(s, extra) {
       <div class="cj-num"><span>${abierta ? 'Efectivo en caja' : 'Efectivo esperado'}</span><b>${pesos(s.efectivoEsperado || 0)}</b></div>
     </div>
     <div class="cj-det">${det}</div>
-    ${arqueo}${botones}
+    ${arqueo}${botonMovimiento}
     <div class="cj-lista-tit">Cobros${ventas.length ? ' · tocá uno para ver el detalle' : ''}</div>
     ${filas || '<div class="cj-det" style="margin:0">Todavía no hay cobros.</div>'}
     ${filasGrises ? '<div class="cj-lista-tit">También en esta caja</div>' + filasGrises : ''}
+    ${botonCerrar}
   </div>`;
 }
 
@@ -6440,7 +6720,7 @@ async function verCajaAnterior(apertura) {
   m.style.display = 'flex';
   m.innerHTML = `<div class="modal" style="max-width:620px;padding:0;background:transparent;border:none;max-height:92vh;overflow:auto">
       ${_cuadroCaja(s, {})}
-      <div style="display:flex;justify-content:flex-end;margin-top:10px"><button class="mbcancel" style="background:var(--G)" onclick="document.getElementById('modal-caja').remove()">Cerrar</button></div>
+      <div class="cj-modal-pie"><button class="mbcancel" onclick="document.getElementById('modal-caja').remove()">Cerrar</button></div>
     </div>`;
   m.addEventListener('click', ev => { if (ev.target === m) m.remove(); });
   document.body.appendChild(m);
@@ -6546,9 +6826,9 @@ function _gruposInforme(d) {
     g[k].n++;
     if (k === 'delivery') g.envios += Number(v.costoEnvio) || 0;
   });
-  g.promMesa = g.salon.n ? g.salon.total / g.salon.n : 0;
+  g.promMesa = g.salon.n ? Math.round(g.salon.total / g.salon.n) : 0; // al peso más cercano
   const llevar = g.retiro.n + g.delivery.n;
-  g.promLlevar = llevar ? (g.retiro.total + g.delivery.total - g.envios) / llevar : 0;
+  g.promLlevar = llevar ? Math.round((g.retiro.total + g.delivery.total - g.envios) / llevar) : 0;
   return g;
 }
 
@@ -6679,13 +6959,24 @@ function exportarInforme() {
 // Caja
 
 let _cajaAbiertaActual = true;
-async function cargarEstadoCaja() {
-  try {
-    const c = await api('/ventas/caja');
-    _cajaAbiertaActual = c ? c.abierta !== false : true;
-    if (c && c.jornadaActual) _jornadaCaja = c.jornadaActual;
-    return c;
-  } catch(e) { return null; }
+/* Varias partes del panel piden el estado de la caja en la misma actualización
+   (resumen, pestaña Ventas, aviso de caja vieja). Mientras una lectura está en
+   camino, las demás esperan esa misma respuesta en vez de pedirla otra vez. */
+let _cajaEnCamino = null;
+function cargarEstadoCaja() {
+  if (!_cajaEnCamino) {
+    _cajaEnCamino = (async () => {
+      try {
+        const c = await api('/ventas/caja');
+        _cajaAbiertaActual = c ? c.abierta !== false : true;
+        if (c && c.jornadaActual) _jornadaCaja = c.jornadaActual;
+        _avisarCajaVieja(c);
+        return c;
+      } catch(e) { return null; }
+      finally { _cajaEnCamino = null; }
+    })();
+  }
+  return _cajaEnCamino;
 }
 
 async function abrirCaja() {
@@ -6767,8 +7058,8 @@ async function cerrarCaja() {
   const esperado = c && c.efectivoEsperado != null ? Number(c.efectivoEsperado) : null;
   const contado = await pedirDato('¿Cuánto efectivo hay en la caja?'
     + (esperado != null ? '\nDebería haber ' + pesos(esperado) + '.' : '')
-    + '\nSi no lo contaste, dejalo vacío.',
-    { tipo: 'monto', opcional: true, boton: 'Cerrar caja', placeholder: esperado != null ? _formatoPlata(String(Math.round(esperado))) : '',
+    + '\nContalo antes de cerrar: así sabés si cerró justo.',
+    { tipo: 'monto', boton: 'Cerrar caja', botonSinValor: 'Cerrar sin contar', placeholder: esperado != null ? _formatoPlata(String(Math.round(esperado))) : '',
       alEscribir: v => {
         if (esperado == null || String(v).trim() === '') return '';
         const dif = Number(v) - esperado;
@@ -6797,6 +7088,14 @@ let _resVistas = [];
 
 // Qué se está mirando: 'hoy', 'fecha', 'proximas' o 'buscar'.
 let _resVista = 'hoy';
+/** Hoy / Próximos 7 días: se marca el que se está mirando, como las pestañas. */
+function _resMarcarFiltro() {
+  document.querySelectorAll('.res-filtro').forEach(b => {
+    const on = b.dataset.vista === _resVista;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+}
 const DIAS_MAX_RESERVA = 90;
 
 /** Día de trabajo: hasta las 6 de la mañana sigue siendo la noche anterior. */
@@ -6835,6 +7134,7 @@ function _fechaFormSegunVista(fecha) {
 
 async function cargarReservas() {
   _resVista = 'hoy';
+  _resMarcarFiltro();
   _prepararFormReserva();
   const filtro = document.getElementById('res-fecha-filtro');
   if (filtro) filtro.value = diaDeTrabajo();
@@ -6849,6 +7149,7 @@ async function buscarReservasPorFecha() {
   const fecha = document.getElementById('res-fecha-filtro').value;
   if (!fecha || fecha === diaDeTrabajo()) { cargarReservas(); return; }
   _resVista = 'fecha';
+  _resMarcarFiltro();
   _fechaFormSegunVista(fecha);
   try {
     renderReservas(await api('/reservas/fecha?fecha=' + fecha), fecha);
@@ -6857,6 +7158,7 @@ async function buscarReservasPorFecha() {
 
 async function verReservasProximas() {
   _resVista = 'proximas';
+  _resMarcarFiltro();
   try {
     renderReservas(await api('/reservas/proximas?dias=6'), null, 'proximas');
   } catch(e) { document.getElementById('rlist-b').innerHTML = '<div class="empty" style="color:var(--RD)">No se pudieron cargar las próximas reservas</div>'; }
@@ -6867,6 +7169,7 @@ async function buscarReservasTexto() {
   if (!q) { if (_resVista === 'buscar') cargarReservas(); return; }
   if (q.length < 2) { toast('Escribí al menos 2 letras o números', 'err'); return; }
   _resVista = 'buscar';
+  _resMarcarFiltro();
   try {
     renderReservas(await api('/reservas/buscar?q=' + encodeURIComponent(q)), null, 'buscar', q);
   } catch(e) { toast(e.message || 'No se pudo buscar', 'err'); }
@@ -7081,9 +7384,15 @@ async function cancelarRes(id) {
 // muestran las líneas verdes, se cargan las promos y se pide el descuento a mano.
 let _promos = [];
 const MG_PROMOS = '__promos';
-async function cargarPromos() {
+/* Las promos cambian poco: se vuelven a pedir si pasó un minuto o si se editaron
+   recién (forzar), no cada vez que se entra a una pestaña. */
+const PROMOS_VIGENCIA_MS = 60000;
+let _promosLeidasEn = 0;
+async function cargarPromos(forzar) {
   if (currentRol === 'COCINA') { _promos = []; return; }
-  try { _promos = (await api('/promociones')) || []; } catch (e) { _promos = []; }
+  if (!forzar && _promosLeidasEn && Date.now() - _promosLeidasEn < PROMOS_VIGENCIA_MS) return;
+  try { _promos = (await api('/promociones')) || []; _promosLeidasEn = Date.now(); }
+  catch (e) { _promos = []; _promosLeidasEn = 0; }
 }
 function _canalDe(tipo) { return tipo === 'DELIVERY' ? 'DELIVERY' : (tipo === 'LOCAL' ? 'SALON' : 'RETIRO'); }
 function _npTipoActual() { return currentRol === 'MOZO' ? 'LOCAL' : ((document.getElementById('np-tipo') || {}).value || 'RETIRO'); }
@@ -7308,7 +7617,7 @@ function renderPromosGestor() {
     + `<button type="button" class="promo-nueva" onclick="abrirPromo(null)">+ Nueva promoción</button>`;
 }
 async function _recargarPromosGestor() {
-  await cargarPromos();
+  await cargarPromos(true);
   if (mgCat === MG_PROMOS) renderPromosGestor();
 }
 async function activarPromo(id, activa) {
@@ -7560,7 +7869,7 @@ async function cargarMenu() {
       b.onclick = () => { document.querySelectorAll('#mg-cats .mg-cat').forEach(x => x.classList.remove('on')); b.classList.add('on'); mgCat = cat; renderMgItems(prods); };
       cr.appendChild(b);
     };
-    cats.forEach(cat => chip(cat, cat));
+    cats.forEach(cat => chip(cat, _mayus(cat)));
     if (fuera.length) chip(MG_FUERA, 'Fuera de la carta (' + fuera.length + ')', ' mg-cat-fuera');
     // K2: las promos se arman en el mismo gestor (solo el administrador).
     if (currentRol === 'ADMIN') { chip(MG_PROMOS, 'Promociones', ' mg-cat-promos'); cargarPromos().then(() => { if (mgCat === MG_PROMOS) renderPromosGestor(); }); }
@@ -7603,7 +7912,7 @@ function renderMgItems(prods) {
     </div>`;
   if (verFuera) {
     document.getElementById('mg-items').innerHTML = `<div class="mg-fuera-ayuda">Estos platos no aparecen en la carta. Con VOLVER A LA CARTA vuelven a su categoría; con BORRAR se eliminan (si nunca se pidieron).</div>`
-      + fuera.map(p => tarjeta(p).replace('<div class="mg-name">', `<div class="mg-cat-de">${esc(p.categoria || '')}</div><div class="mg-name">`)).join('');
+      + fuera.map(p => tarjeta(p).replace('<div class="mg-name">', `<div class="mg-cat-de">${esc(_mayus(p.categoria || ''))}</div><div class="mg-name">`)).join('');
     return;
   }
   document.getElementById('mg-items').innerHTML = items.map(tarjeta).join('') + `
@@ -8467,6 +8776,40 @@ function llenarHoraReserva(cfg, idFecha, idHora, valorActual) {
     ? '<option value="">Elegí la hora</option>' + horas.map(h => '<option value="' + h.valor + '">' + h.texto + '</option>').join('')
     : '<option value="">' + (fecha.value ? 'Ese día ya pasó' : 'Elegí primero la fecha') + '</option>';
   sel.value = horas.some(h => h.valor === antes) ? antes : '';
+  if (idHora === 'res-hora') { _resHorasTodas = false; _resPintarHoras(); }
+}
+
+/* La hora de la reserva se elige con botones, igual que en Nuevo pedido: de a media
+   hora, por turno, primero las próximas y el resto con "Ver más horarios".
+   El select oculto sigue guardando el valor elegido. */
+let _resHorasTodas = false;
+const RES_HORAS_A_LA_VISTA = 8;
+function _resPintarHoras() {
+  const sel = document.getElementById('res-hora');
+  const cont = document.getElementById('res-hora-slots');
+  if (!sel || !cont) return;
+  const elegida = sel.value;
+  const todas = [...sel.options].map(o => o.value).filter(v => v && (v.endsWith(':00') || v.endsWith(':30') || v === elegida));
+  if (!todas.length) { cont.innerHTML = '<div class="res-hora-vacia">' + esc(sel.options[0] ? sel.options[0].textContent : '') + '</div>'; return; }
+  const lejos = elegida && todas.indexOf(elegida) >= RES_HORAS_A_LA_VISTA;
+  const verTodas = _resHorasTodas || lejos;
+  const horas = verTodas ? todas : todas.slice(0, RES_HORAS_A_LA_VISTA);
+  const turno = h => { const n = Number(h.substring(0, 2)); return n < 6 ? 'Madrugada' : n < 16 ? 'Mediodía' : n < 20 ? 'Tarde' : 'Noche'; };
+  const grupos = [];
+  horas.forEach(h => {
+    const t = turno(h);
+    if (!grupos.length || grupos[grupos.length - 1].t !== t) grupos.push({ t, horas: [] });
+    grupos[grupos.length - 1].horas.push(h);
+  });
+  cont.innerHTML = grupos.map(g => `<div class="np-slot-turno">${g.t}</div><div class="np-slot-grilla">${g.horas.map(h =>
+    `<button type="button" class="np-slot${h === elegida ? ' on' : ''}" onclick="resElegirHora('${h}')">${h}</button>`).join('')}</div>`).join('')
+    + (todas.length > RES_HORAS_A_LA_VISTA && !lejos
+      ? `<button type="button" class="np-slot-mas" onclick="_resHorasTodas=!_resHorasTodas;_resPintarHoras()">${verTodas ? 'Ver menos horarios' : 'Ver más horarios'}</button>` : '');
+}
+function resElegirHora(h) {
+  const sel = document.getElementById('res-hora');
+  sel.value = sel.value === h ? '' : h;
+  _resPintarHoras();
 }
 
 function aplicarNombreEnPanel(nombre) {
@@ -8549,6 +8892,7 @@ async function cargarConfig() {
     const cfg = await api('/config');
     try { localStorage.setItem('app_cfg', JSON.stringify(cfg)); } catch(eLS) {}
     aplicarCfgEnForm(cfg);
+    _cfgMarcarCambios(false);
   } catch(e) {
     // Sin conexión: la última configuración que se vio en este aparato, solo para mirar.
     try {
@@ -8658,6 +9002,7 @@ async function _guardarConfigReal() {
       if (guardada.fondoLoginUrl) localStorage.setItem('app_fondo_login', guardada.fondoLoginUrl); else localStorage.removeItem('app_fondo_login');
     } catch (eLS) { /* no es necesario */ }
     mostrarCfgToast('Cambios guardados.', 'var(--Y)');
+    _cfgMarcarCambios(false);
   } catch (e) {
     // El mensaje del servidor llega como oración completa: va en minúscula y con un solo punto.
     const motivo = String(e.message || 'sin conexión con el servidor').trim().replace(/\.+$/, '');
@@ -8787,7 +9132,6 @@ function abrirRecuperarPass() {
 <!-- Manual de uso -->
 <div id="modal-manual" style="display:none;position:fixed;inset:0;z-index:9999;background:var(--BG);overflow-y:auto;font-family:'Inter',system-ui,sans-serif">
   <div style="max-width:900px;margin:0 auto;padding-bottom:40px;position:relative">
-    <button onclick="cerrarManual()" style="position:fixed;top:12px;right:16px;z-index:10000;background:var(--AC);border:none;color:var(--AC-c);font-family:'Inter',system-ui,sans-serif;font-weight:700;font-size:14px;letter-spacing:normal;padding:8px 16px;border-radius:6px;cursor:pointer">Cerrar</button>
     <style>
       #modal-manual .section{display:none;padding:24px 24px 40px}
       #modal-manual .section.visible{display:block}
@@ -8818,6 +9162,7 @@ function abrirRecuperarPass() {
   <img id="manual-logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23555'/%3E%3Ctext x='32' y='38' font-family='Arial,sans-serif' font-size='13' fill='%23fff' text-anchor='middle' font-weight='bold' letter-spacing='1'%3ELOGO%3C/text%3E%3C/svg%3E" style="width:36px;height:36px;border-radius:50%;object-fit:contain;border:2px solid var(--AC);flex-shrink:0;background:var(--BG);padding:2px" alt="Logo">
   <span style="font-family:'Inter',system-ui,sans-serif;font-weight:700;font-size:20px;letter-spacing:normal;color:var(--T)">Panel<b style="color:var(--Y)">Admin</b></span>
   <span style="font-size:12px;color:rgba(var(--FG-rgb),.34);font-family:'Inter',system-ui,sans-serif;font-weight:600;letter-spacing:normal">Manual de uso</span>
+  <button type="button" class="manual-cerrar" onclick="cerrarManual()">Cerrar</button>
 </div>
 
 <!-- Inicio -->
@@ -8947,7 +9292,7 @@ function abrirRecuperarPass() {
     </div></div>
     <div class="step"><div class="step-num">6</div><div class="step-body">
       <h3>Cuenta y cobro</h3>
-      <p>Con <b>Ver cuenta</b> le mostrás al cliente lo que lleva, con los platos iguales juntos. Cuando todo está entregado la mesa dice <b>Todo entregado · Avisale al cajero para cobrar</b>: el cobro lo hace el cajero.</p>
+      <p>Con <b>Ver cuenta</b> le mostrás al cliente lo que lleva, con los platos iguales juntos. Cuando todo está entregado la mesa muestra la etiqueta <b style="color:var(--OK)">PARA COBRAR</b>: avisale al cajero, que es quien cobra.</p>
     </div></div>
     <div class="step"><div class="step-num">7</div><div class="step-body">
       <h3>Cancelar una mesa</h3>
@@ -8991,7 +9336,16 @@ function abrirRecuperarPass() {
       <ul>
         <li>Tiene que estar conectado al mismo WiFi o a la misma red que la compu servidor.</li>
         <li>La compu servidor tiene que estar prendida y con el programa abierto.</li>
-        <li>Revisá la dirección: es la de la compu servidor con <span class="tag">:8080</span> al final. Mirá <b>Conectar aparatos</b>.</li>
+        <li>Revisá la dirección: es la de la compu servidor con <span class="tag">:8082</span> al final. Mirá <b>Conectar aparatos</b>.</li>
+        <li>Si en la compu servidor apareció un aviso del Firewall de Windows, tiene que estar permitido en <b>redes privadas</b>. Si se canceló, buscá en Windows "Permitir una aplicación a través del Firewall" y tildá <b>Privada</b> en Java.</li>
+      </ul>
+    </div>
+    <div class="panel-card">
+      <h4>Arriba dice "Versión de prueba" o "solo para mirar"</h4>
+      <ul>
+        <li>El sistema trae <b>15 días de prueba</b> completos. Después hace falta la licencia.</li>
+        <li>Para activarla: <b>Configuración → Licencia → Ver o activar la licencia</b>. Copiá el <b>código de esta compu</b> y mandáselo a LYNXA Sistemas. Cuando te llegue la licencia, pegala en esa misma ventana y tocá <b>Activar</b>.</li>
+        <li>Sin licencia (o con el abono vencido) el sistema queda <b>solo para mirar</b>: se ven los pedidos, las ventas y los informes, pero no se cargan pedidos ni se cobra. Los datos no se pierden.</li>
       </ul>
     </div>
     <div class="panel-card">
@@ -9035,7 +9389,7 @@ function abrirRecuperarPass() {
       <h4>Pedidos activos</h4>
       <ul>
         <li>Arriba dice si la caja está abierta y cuánto se vendió desde que se abrió.</li>
-        <li>Tres secciones, una al lado de la otra: <b>Mesas</b>, <b>Delivery</b> y <b>Retiro</b>, cada una con su número. En el celular se pasan deslizando hacia el costado. Cada pedido muestra en qué está (Pendiente, En preparación, Listo) y su botón para avanzar; en delivery y retiro todo el pedido avanza junto.</li>
+        <li>Tres secciones, una al lado de la otra: <b>Mesas</b>, <b>Delivery</b> y <b>Retiro</b>, cada una con su número. En el celular se pasan deslizando hacia el costado. Cada pedido muestra en qué está: <b style="color:var(--RD)">Pendiente</b> en rojo, <b style="color:#f08c00">En preparación</b> en naranja y <b style="color:var(--OK)">Listo</b> en verde y su botón para avanzar; en delivery y retiro todo el pedido avanza junto.</li>
         <li>Si a una mesa le agregan platos, quedan arriba con el título <b>Agregado</b> y la hora. Si cambia una cantidad se ve el número viejo tachado y el nuevo (<s>5</s> → 3).</li>
         <li>Abajo, <b>Entregados</b>: con <b>Ocultar</b> se esconde toda la lista hasta tocar Mostrar o cerrar la caja.</li>
         <li>En cada plato de una mesa tenés <b>Empezar</b>, <b>Marcar listo</b> y <b>Entregar</b>, por si cocina trabaja en papel.</li>
@@ -9051,9 +9405,9 @@ function abrirRecuperarPass() {
     <div class="panel-card">
       <h4>Ventas y caja</h4>
       <ul>
-        <li><b>Abrir caja</b> con el cambio inicial. Mientras está abierta: <b>Retiro o gasto</b> y la lista de cobros ("Mesa 3 · Mateo"). Tocá un cobro para ver el detalle: qué se pidió, quién atendió y quién cobró.</li>
+        <li><b>Abrir caja</b> con el cambio inicial. Mientras está abierta: <b>Retiro o gasto</b> (debajo de los totales por medio de pago) y la lista de cobros ("Mesa 3 · Mateo"). Tocá un cobro para ver el detalle: qué se pidió, quién atendió y quién cobró.</li>
         <li>En un cobro podés <b>Corregir medio de pago</b> o <b>Anular cobro</b> (pide el motivo).</li>
-        <li><b>Cerrar caja</b>: avisa qué mesas quedan sin cobrar y pide el efectivo contado para ver si cerró justo.</li>
+        <li><b>Cerrar caja</b> (abajo a la derecha): avisa qué mesas quedan sin cobrar y pide el efectivo contado para ver si cerró justo.</li>
       </ul>
     </div>
     <div class="panel-card">
@@ -9119,7 +9473,7 @@ function abrirRecuperarPass() {
     </div></div>
     <div class="step"><div class="step-num">4</div><div class="step-body">
       <h3>Mesas</h3>
-      <p>Cada plato tiene su botón (empezar, marcar listo, entregar). Cuando todo está entregado aparece <b>Cobrar mesa</b>; antes se puede cobrar desde <b>Ver cuenta</b>. Con el lápiz editás la mesa: agregar o sacar platos, cambiar el número o el mozo, o juntarla con otra mesa abierta.</p>
+      <p>Cada plato tiene su botón (empezar, marcar listo, entregar). Cuando todo está entregado la mesa muestra la etiqueta <b style="color:var(--OK)">PARA COBRAR</b> y aparece <b>Cobrar mesa</b>; antes se puede cobrar desde <b>Ver cuenta</b>. Con <b>Editar</b> cambiás la mesa: agregar o sacar platos, cambiar el número o el mozo, o juntarla con otra mesa abierta.</p>
     </div></div>
     <div class="step"><div class="step-num">5</div><div class="step-body">
       <h3>Pedidos por teléfono o en el mostrador</h3>
@@ -9186,7 +9540,7 @@ function abrirRecuperarPass() {
     </div></div>
     <div class="step"><div class="step-num">3</div><div class="step-body">
       <h3>Abrí Chrome y escribí la dirección</h3>
-      <p>Es la dirección de la compu servidor en la red seguida de <span class="tag">:8080</span>, por ejemplo <span class="tag">http://192.168.0.10:8080</span>. En la compu servidor misma alcanza con <span class="tag">http://localhost:8080</span>.</p>
+      <p>Es la dirección de la compu servidor en la red seguida de <span class="tag">:8082</span>, por ejemplo <span class="tag">http://192.168.0.10:8082</span>. La dirección exacta aparece en la ventana del Gestor que queda abierta en la compu servidor ("Celulares y tablets del local"). En la compu servidor misma alcanza con <span class="tag">http://localhost:8082</span>.</p>
       <div class="tip">Conviene que la compu servidor tenga siempre la misma dirección (IP fija en el router), así no cambia de un día para el otro.</div>
     </div></div>
     <div class="step"><div class="step-num">4</div><div class="step-body">
@@ -9245,6 +9599,16 @@ function cerrarManual() {
 
 
 
+/* Con cambios sin guardar en Configuración, "Guardar cambios" queda fijo abajo de la
+   pantalla, así no hay que bajar hasta el final para guardar. */
+function _cfgMarcarCambios(hay) {
+  const g = document.querySelector('#sp-config .cfg-guardar');
+  if (g) g.classList.toggle('cfg-sucio', !!hay);
+}
+['input', 'change'].forEach(tipo => document.addEventListener(tipo, ev => {
+  if (ev.target && ev.target.closest && ev.target.closest('#sp-config')) _cfgMarcarCambios(true);
+}));
+
 /* Tema / apariencia: se ve al instante y se guarda con "Guardar cambios". */
 let _themeStaged = null;
 function _temaEnEdicion() { return Object.assign({}, _themeStaged || getTheme()); }
@@ -9259,6 +9623,7 @@ function elegirTema(modo) {
   _themeStaged = t;
   applyTheme(t);
   refreshThemeUI();
+  _cfgMarcarCambios(true);
 }
 function colorDelTema(campo, valor) {
   const hex = String(valor || '').trim();
@@ -9269,9 +9634,11 @@ function colorDelTema(campo, valor) {
   _themeStaged = t;
   applyTheme(t);
   refreshThemeUI();
+  _cfgMarcarCambios(true);
 }
 /** Sale de Configuración sin guardar: vuelve a los colores guardados. */
 function descartarTema() {
+  _cfgMarcarCambios(false);
   if (!_themeStaged) return;
   _themeStaged = null;
   applyTheme(getTheme());
