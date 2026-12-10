@@ -17,7 +17,7 @@
 
   const CLAVE = 'gg-demo-datos-v1';
   const CLAVE_AVISO = 'gg-demo-aviso';
-  const VERSION_DATOS = 3;
+  const VERSION_DATOS = 4;
 
   // ---------- Fechas (siempre hora local, formato ISO sin zona, como Jackson) ----------
   const pad = (n, l = 2) => String(n).padStart(l, '0');
@@ -1227,7 +1227,6 @@
       [4, 'Picada loca', 'Degustación de papas, milanesa, bombas de papa y croquetas.', 27000, null, 'Picadas', 'picada-loca.jpg'],
       [5, 'Bife de cerdo', 'Con guarnición a elección.[acomp:custom][acomp-ops:Papas fritas, Puré, Ensalada]', 20000, null, 'Platos', 'bife.jpg'],
       [6, 'Patitas de pollo', '[acomp:custom][acomp-ops:Papas fritas, Puré, Ensalada]', 6000, V([['Chica', 6000], ['Grande', 11000]]), 'Platos', 'patitas.jpg'],
-      [7, 'Pizza muzzarella', 'Salsa de tomate, muzzarella y aceitunas.', 11000, V([['Media', 11000], ['Entera', 20000]]), 'Pizzas', 'pizza.jpg'],
       [8, 'Papas fritas', '', 5000, V([['Chica', 5000], ['Grande', 10000]]), 'Platos', 'papas.jpg'],
       [9, 'Cerveza tirada', 'Rubia, roja o negra.', 4500, V([['Pinta', 4500], ['Litro', 8000]]), 'Bebidas', null],
       [10, 'Agua mineral', '', 2000, null, 'Bebidas', null],
@@ -1247,9 +1246,7 @@
       { id: 1, nombre: 'Happy hour cerveza', tipo: 'PORCENTAJE', activa: true, eliminada: false, productoId: 9, porcentaje: 20, dias: [],
         desde: '18:00:00', hasta: '21:00:00', paraSalon: true, paraRetiro: true, paraDelivery: false, comboProductos: [] },
       { id: 2, nombre: '2x1 en papas fritas', tipo: 'LLEVA_PAGA', activa: true, eliminada: false, productoId: 8, lleva: 2, paga: 1,
-        dias: [2, 3, 4], paraSalon: true, paraRetiro: true, paraDelivery: true, comboProductos: [] },
-      { id: 3, nombre: 'Combo pizza + 2 pintas', tipo: 'COMBO', activa: false, eliminada: false, comboProductos: [7, 9, 9], comboPrecio: 24000,
-        dias: [5, 6], paraSalon: true, paraRetiro: true, paraDelivery: true }
+        dias: [2, 3, 4], paraSalon: true, paraRetiro: true, paraDelivery: true, comboProductos: [] }
     ];
     S.seq.promo = 3;
 
@@ -1293,7 +1290,7 @@
     }
     const platosAzar = () => {
       const n = 1 + azar(3), l = [];
-      for (let i = 0; i < n; i++) l.push([[1, 3, 4, 5, 6, 7, 8, 11][azar(8)], 1 + azar(2)]);
+      for (let i = 0; i < n; i++) l.push([[1, 3, 4, 5, 6, 8, 11][azar(7)], 1 + azar(2)]);
       l.push([[2, 9, 9, 10][azar(4)], 1 + azar(3)]);
       return l;
     };
@@ -1328,13 +1325,13 @@
     D.movimientos.push({ id: nuevoId('mov'), fechaHora: momentoDe(apHoy), tipo: 'FONDO', monto: 15000, motivo: 'Cambio inicial', usuario: 'Martín', anuladoEn: null, anuladoPor: null, motivoAnulacion: null });
     D.movimientos.push({ id: nuevoId('mov'), fechaHora: momentoDe(hace(100)), tipo: 'GASTO', monto: 3000, motivo: 'Hielo', usuario: 'Martín', anuladoEn: null, anuladoPor: null, motivoAnulacion: null });
     cobrar(armar('LOCAL', hace(130), { mesa: '2', mozo: 4, creador: 4 }, [[3, 1], [9, 3, null, 'Pinta']]), 'EFECTIVO', hace(85), 2, jHoy);
-    cobrar(armar('RETIRO', hace(110), { nombre: 'Marcos', tel: '3447 556677', pago: 'TRANSFERENCIA' }, [[7, 1, null, 'Entera'], [2, 2]]), 'TRANSFERENCIA', hace(90), 2, jHoy);
+    cobrar(armar('RETIRO', hace(110), { nombre: 'Marcos', tel: '3447 556677', pago: 'TRANSFERENCIA' }, [[4, 1], [2, 2]]), 'TRANSFERENCIA', hace(90), 2, jHoy);
     cobrar(armar('DELIVERY', hace(95), { nombre: 'Ana López', tel: '3447 112233', dir: 'Rivadavia 540', pago: 'EFECTIVO' }, [[1, 2], [10, 2]]), 'EFECTIVO', hace(55), 2, jHoy);
     cobrar(armar('LOCAL', hace(80), { mesa: '7', mozo: 5, creador: 5 }, [[5, 2, null, 'Puré'], [9, 2, null, 'Litro']]), 'TARJETA', hace(30), 2, jHoy);
     // Lo que está en curso ahora.
     const m3 = armar('LOCAL', hace(40), { mesa: '3', mozo: 4, creador: 4 }, [[4, 1, 'LISTO'], [9, 2, 'ENTREGADO', 'Pinta'], [1, 1, 'PREPARACION']]);
     recalcularEstado(m3, ahora());
-    const m5 = armar('LOCAL', hace(8), { mesa: '5', mozo: 5, creador: 5 }, [[7, 1, 'PENDIENTE', 'Entera'], [2, 2, 'PENDIENTE'], [8, 1, 'PENDIENTE', 'Grande']]);
+    const m5 = armar('LOCAL', hace(8), { mesa: '5', mozo: 5, creador: 5 }, [[1, 1, 'PENDIENTE'], [2, 2, 'PENDIENTE'], [8, 1, 'PENDIENTE', 'Grande']]);
     recalcularEstado(m5, ahora());
     const ret = armar('RETIRO', hace(25), { nombre: 'Carla', tel: '3447 667788', pago: 'EFECTIVO' }, [[5, 1, null, 'Papas fritas']]);
     ret.estado = 'LISTO';
